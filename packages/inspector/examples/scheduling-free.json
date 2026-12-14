@@ -1,0 +1,13 @@
+{
+  "name": "Scheduling bot: the cheapest free stack",
+  "location": { "label": "US West (California) — change this to where you run it" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 3500,
+  "maxTokens": 120,
+  "suites": [
+    { "id": "whisper-large-v3-turbo", "kind": "stt", "input": "booking-question", "audio": "../fixtures/booking-question.wav", "language": "en", "provider": "groq", "model": "whisper-large-v3-turbo" },
+    { "id": "gpt-oss-20b", "kind": "llm", "input": "booking-question", "provider": "groq", "model": "openai/gpt-oss-20b", "options": { "reasoning_effort": "low" } },
+    { "id": "allam-2-7b", "kind": "llm", "input": "booking-question", "provider": "groq", "model": "allam-2-7b" }
+  ]
+}

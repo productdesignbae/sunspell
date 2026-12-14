@@ -1,0 +1,21 @@
+name: Question about a result or the methodology
+description: A number looks wrong, or you want to know how something was measured.
+labels: [methodology]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which result or page?
+      placeholder: "Link to the Examples entry, run file or Methodology section"
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or concern
+    validations:
+      required: true
+  - type: checkboxes
+    id: provider
+    attributes:
+      label: Are you writing on behalf of a provider?
+      options:
+        - label: Yes. Providers can point out configuration mistakes and ask for a re-run; say which setting you believe is wrong.

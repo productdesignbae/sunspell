@@ -1,0 +1,11 @@
+{
+  "name": "TTS time to first audible audio — example config",
+  "location": { "label": "Railway US West", "cloud": "railway", "region": "us-west2" },
+  "runs": 30,
+  "warmup": 2,
+  "intervalMs": 750,
+  "suites": [
+    { "id": "cartesia", "kind": "tts", "input": "short-reply", "provider": "cartesia", "model": "PIN-EXACT-MODEL-ID", "voice": "VOICE-UUID" },
+    { "id": "elevenlabs", "kind": "tts", "input": "short-reply", "provider": "elevenlabs", "model": "PIN-EXACT-MODEL-ID", "voice": "VOICE-ID" }
+  ]
+}

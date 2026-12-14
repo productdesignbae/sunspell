@@ -1,0 +1,14 @@
+{
+  "name": "Free models for live calls (speech to text and language model, Groq free tier)",
+  "location": { "label": "US West (California) — change this to where you run it" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 3500,
+  "maxTokens": 300,
+  "suites": [
+    { "id": "whisper-large-v3-turbo", "kind": "stt", "input": "booking-question", "audio": "../fixtures/booking-question.wav", "language": "en", "provider": "groq", "model": "whisper-large-v3-turbo" },
+    { "id": "gpt-oss-20b", "kind": "llm", "input": "booking-question", "provider": "groq", "model": "openai/gpt-oss-20b", "options": { "reasoning_effort": "low" } },
+    { "id": "gpt-oss-120b", "kind": "llm", "input": "booking-question", "provider": "groq", "model": "openai/gpt-oss-120b", "options": { "reasoning_effort": "low" } },
+    { "id": "qwen3.8-27b", "kind": "llm", "input": "booking-question", "provider": "groq", "model": "qwen/qwen3.8-27b" }
+  ]
+}

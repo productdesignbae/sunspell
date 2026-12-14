@@ -1,0 +1,29 @@
+{
+  "name": "Support line: full voice turn, free first",
+  "location": { "label": "US West (California) — change this to where you run it" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 3500,
+  "suites": [
+    {
+      "id": "free-turn-local-voice",
+      "kind": "turn",
+      "input": "order-status",
+      "audio": "../fixtures/order-status.wav",
+      "language": "en",
+      "stt": { "provider": "groq", "model": "whisper-large-v3-turbo" },
+      "llm": { "provider": "groq", "model": "openai/gpt-oss-20b", "options": { "reasoning_effort": "low" } },
+      "tts": { "provider": "openai-compatible", "baseUrl": "http://localhost:8880/v1", "model": "espeak-ng", "voice": "en-us" }
+    },
+    {
+      "id": "turn-paid-voice",
+      "kind": "turn",
+      "input": "order-status",
+      "audio": "../fixtures/order-status.wav",
+      "language": "en",
+      "stt": { "provider": "groq", "model": "whisper-large-v3-turbo" },
+      "llm": { "provider": "groq", "model": "openai/gpt-oss-20b", "options": { "reasoning_effort": "low" } },
+      "tts": { "provider": "deepgram", "model": "PIN-EXACT-MODEL-ID" }
+    }
+  ]
+}

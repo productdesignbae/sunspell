@@ -1,0 +1,45 @@
+{
+  "name": "Open models, hosted fast: open-weight models on Groq",
+  "location": {
+    "label": "Sunspell cloud test machine (region not verified)"
+  },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 2500,
+  "suites": [
+    {
+      "id": "groq-gpt-oss-20b",
+      "kind": "llm",
+      "input": "booking-question",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "options": {
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "id": "groq-gpt-oss-120b",
+      "kind": "llm",
+      "input": "booking-question",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "options": {
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "id": "groq-qwen3-8-27b",
+      "kind": "llm",
+      "input": "booking-question",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "groq-allam-2-7b",
+      "kind": "llm",
+      "input": "booking-question",
+      "provider": "groq",
+      "model": "allam-2-7b"
+    }
+  ]
+}

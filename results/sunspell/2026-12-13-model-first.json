@@ -1,0 +1,4171 @@
+{
+  "schema": "sunspell.run/0.3",
+  "id": "e9042e5a-725c-4eec-8226-5659188477cf",
+  "name": "Which model answers first? Every chat model on Groq and OpenAI's small models",
+  "tool": {
+    "name": "@sunspell/inspector",
+    "version": "0.1.0",
+    "commit": "d05b94f"
+  },
+  "startedAt": "2026-12-13T07:07:45.370Z",
+  "finishedAt": "2026-12-13T07:16:15.042Z",
+  "simulated": false,
+  "environment": {
+    "location": {
+      "label": "Sunspell cloud test machine (region not verified)"
+    },
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "settings": {
+    "runs": 20,
+    "warmup": 2,
+    "intervalMs": 2500,
+    "timeoutMs": 20000,
+    "maxTokens": 120,
+    "sampleRate": 24000
+  },
+  "suites": [
+    {
+      "id": "groq-gpt-oss-20b",
+      "kind": "llm",
+      "config": {
+        "id": "groq-gpt-oss-20b",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "options": {
+          "reasoning_effort": "low"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:07:45.371Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 302.44,
+            "total_ms": 324.82,
+            "output_chars": 72,
+            "first_sentence_ms": 307.19
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 324.82
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:07:48.197Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 306.81,
+            "total_ms": 324.85,
+            "output_chars": 63,
+            "first_sentence_ms": 312.14
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 324.85
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:07:51.024Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 140.15,
+            "total_ms": 162.81,
+            "output_chars": 73,
+            "first_sentence_ms": 141.82
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 162.81
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:07:53.687Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 144.52,
+            "total_ms": 173.77,
+            "output_chars": 81,
+            "first_sentence_ms": 151.71
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 173.77
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:07:56.362Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 451.17,
+            "total_ms": 488.52,
+            "output_chars": 102,
+            "first_sentence_ms": 453.19
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 488.52
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:07:59.352Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 142.55,
+            "total_ms": 166.86,
+            "output_chars": 106,
+            "first_sentence_ms": 143.8
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 166.86
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:02.020Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 170.54,
+            "total_ms": 186.73,
+            "output_chars": 73,
+            "first_sentence_ms": 175.08
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 186.73
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:04.708Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 79.97,
+            "total_ms": 115.93,
+            "output_chars": 99,
+            "first_sentence_ms": 82.02
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 115.93
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:07.325Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 91.33,
+            "total_ms": 124.59,
+            "output_chars": 105,
+            "first_sentence_ms": 103.38
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 124.59
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:09.951Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 78.55,
+            "total_ms": 119.79,
+            "output_chars": 121,
+            "first_sentence_ms": 80.9
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 119.79
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:12.572Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 151.82,
+            "total_ms": 193.03,
+            "output_chars": 119,
+            "first_sentence_ms": 160
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 193.03
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:15.267Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 217.54,
+            "total_ms": 250.17,
+            "output_chars": 84,
+            "first_sentence_ms": 223.54
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 250.17
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:18.019Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 73.11,
+            "total_ms": 113.74,
+            "output_chars": 116,
+            "first_sentence_ms": 76.55
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 113.74
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:20.634Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 278.43,
+            "total_ms": 321.85,
+            "output_chars": 140,
+            "first_sentence_ms": 285.87
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 321.85
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:23.457Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 200.07,
+            "total_ms": 243.21,
+            "output_chars": 128,
+            "first_sentence_ms": 207.06
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 243.21
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:26.202Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 176.2,
+            "total_ms": 215.57,
+            "output_chars": 119,
+            "first_sentence_ms": 183.41
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 215.57
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:28.920Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 247.93,
+            "total_ms": 271.09,
+            "output_chars": 90,
+            "first_sentence_ms": 248.75
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 271.09
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:31.693Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 143.98,
+            "total_ms": 186.95,
+            "output_chars": 135,
+            "first_sentence_ms": 151.1
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 186.95
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:34.382Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 147.48,
+            "total_ms": 176.62,
+            "output_chars": 80,
+            "first_sentence_ms": 153.71
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 176.62
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:37.060Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 131.83,
+            "total_ms": 165.64,
+            "output_chars": 95,
+            "first_sentence_ms": 133.16
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 165.64
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:39.727Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 147.35,
+            "total_ms": 174.74,
+            "output_chars": 108,
+            "first_sentence_ms": 165.81
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 174.74
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:42.403Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 273.73,
+            "total_ms": 301.49,
+            "output_chars": 111,
+            "first_sentence_ms": 274.95
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 301.49
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 73.11,
+          "p50": 147.42,
+          "p90": 274.2,
+          "p95": 287.07,
+          "p99": 418.35,
+          "max": 451.17,
+          "mean": 174.41,
+          "stdev": 88.34
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 113.74,
+          "p50": 181.68,
+          "p90": 303.53,
+          "p95": 330.18,
+          "p99": 456.85,
+          "max": 488.52,
+          "mean": 207.66,
+          "stdev": 88.69
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 73,
+          "p50": 105.5,
+          "p90": 128.7,
+          "p95": 135.25,
+          "p99": 139.05,
+          "max": 140,
+          "mean": 104.25,
+          "stdev": 19.89
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 76.55,
+          "p50": 156.86,
+          "p90": 276.04,
+          "p95": 294.24,
+          "p99": 421.4,
+          "max": 453.19,
+          "mean": 179.79,
+          "stdev": 87.7
+        }
+      }
+    },
+    {
+      "id": "groq-gpt-oss-120b",
+      "kind": "llm",
+      "config": {
+        "id": "groq-gpt-oss-120b",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "options": {
+          "reasoning_effort": "low"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:08:42.705Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 313.95,
+            "total_ms": 372.79,
+            "output_chars": 101,
+            "first_sentence_ms": 368.23
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 372.79
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:08:45.580Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 181.15,
+            "total_ms": 268.59,
+            "output_chars": 148,
+            "first_sentence_ms": 185.11
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 268.59
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:48.350Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 333.65,
+            "total_ms": 411.6,
+            "output_chars": 123,
+            "first_sentence_ms": 337.66
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 411.6
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:51.263Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 249.34,
+            "total_ms": 309.2,
+            "output_chars": 104,
+            "first_sentence_ms": 253.23
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 309.2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:54.074Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 210.23,
+            "total_ms": 295.33,
+            "output_chars": 153,
+            "first_sentence_ms": 213.76
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 295.33
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:56.871Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 192.67,
+            "total_ms": 237.33,
+            "output_chars": 105,
+            "first_sentence_ms": 197.44
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 237.33
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:08:59.610Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 383.27,
+            "total_ms": 443.74,
+            "output_chars": 105,
+            "first_sentence_ms": 387.16
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 443.74
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:02.556Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 298.56,
+            "total_ms": 355.47,
+            "output_chars": 95,
+            "first_sentence_ms": 303.17
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 355.47
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:05.413Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 179.22,
+            "total_ms": 242.43,
+            "output_chars": 117,
+            "first_sentence_ms": 239.23
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 242.43
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:08.157Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 324.21,
+            "total_ms": 384.83,
+            "output_chars": 105,
+            "first_sentence_ms": 327.33
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 384.83
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:11.043Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 154.37,
+            "total_ms": 240.21,
+            "output_chars": 128,
+            "first_sentence_ms": 159.89
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 240.21
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:13.785Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 243.45,
+            "total_ms": 308.04,
+            "output_chars": 119,
+            "first_sentence_ms": 247.36
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 308.04
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:16.594Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 234.77,
+            "total_ms": 317.85,
+            "output_chars": 150,
+            "first_sentence_ms": 239.65
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 317.85
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:19.413Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 182.81,
+            "total_ms": 248.13,
+            "output_chars": 123,
+            "first_sentence_ms": 186.49
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 248.13
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:22.163Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 193.2,
+            "total_ms": 248.21,
+            "output_chars": 133,
+            "first_sentence_ms": 196
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 248.21
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:24.913Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 364.79,
+            "total_ms": 428.75,
+            "output_chars": 117,
+            "first_sentence_ms": 425.53
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 428.75
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:27.843Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 255.63,
+            "total_ms": 325.07,
+            "output_chars": 119,
+            "first_sentence_ms": 284.25
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 325.07
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:30.670Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 269.21,
+            "total_ms": 333.7,
+            "output_chars": 126,
+            "first_sentence_ms": 272.91
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 333.7
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:33.505Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 187.04,
+            "total_ms": 232.64,
+            "output_chars": 105,
+            "first_sentence_ms": 191.92
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 232.64
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:36.239Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 184.89,
+            "total_ms": 236.48,
+            "output_chars": 120,
+            "first_sentence_ms": 234.1
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 236.48
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:38.978Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 178.93,
+            "total_ms": 241.74,
+            "output_chars": 119,
+            "first_sentence_ms": 182.87
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 241.74
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:41.721Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 161.47,
+            "total_ms": 217.37,
+            "output_chars": 133,
+            "first_sentence_ms": 165.59
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 217.37
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 154.37,
+          "p50": 222.5,
+          "p90": 336.76,
+          "p95": 365.71,
+          "p99": 379.76,
+          "max": 383.27,
+          "mean": 239.09,
+          "stdev": 69.57
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 217.37,
+          "p50": 301.69,
+          "p90": 413.32,
+          "p95": 429.5,
+          "p99": 440.89,
+          "max": 443.74,
+          "mean": 302.91,
+          "stdev": 71.46
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 95,
+          "p50": 119,
+          "p90": 134.7,
+          "p95": 150.15,
+          "p99": 152.43,
+          "max": 153,
+          "mean": 119.95,
+          "stdev": 14.95
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 159.89,
+          "p50": 239.44,
+          "p90": 342.61,
+          "p95": 389.08,
+          "p99": 418.24,
+          "max": 425.53,
+          "mean": 252.28,
+          "stdev": 73.4
+        }
+      }
+    },
+    {
+      "id": "groq-qwen3-8-27b",
+      "kind": "llm",
+      "config": {
+        "id": "groq-qwen3-8-27b",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b"
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:09:41.939Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 194.45,
+            "total_ms": 266.68,
+            "output_chars": 163,
+            "first_sentence_ms": 215.04
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 266.68
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:09:44.707Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 209.49,
+            "total_ms": 288.2,
+            "output_chars": 198,
+            "first_sentence_ms": 249.58
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 288.2
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:47.497Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 189.84,
+            "total_ms": 253.79,
+            "output_chars": 148,
+            "first_sentence_ms": 227.96
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 253.79
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:50.252Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 56.04,
+            "total_ms": 123.1,
+            "output_chars": 136,
+            "first_sentence_ms": 83.53
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 123.1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:52.876Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 78.97,
+            "total_ms": 170.53,
+            "output_chars": 165,
+            "first_sentence_ms": 130.82
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 170.53
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:55.548Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 91.29,
+            "total_ms": 151.67,
+            "output_chars": 106,
+            "first_sentence_ms": 114.16
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 151.67
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:09:58.201Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 172.07,
+            "total_ms": 234.79,
+            "output_chars": 123,
+            "first_sentence_ms": 187.82
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 234.79
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:00.937Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 265.28,
+            "total_ms": 343.75,
+            "output_chars": 182,
+            "first_sentence_ms": 315.73
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 343.75
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:03.783Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 114.8,
+            "total_ms": 221.8,
+            "output_chars": 180,
+            "first_sentence_ms": 183.16
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 221.8
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:06.506Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 161.3,
+            "total_ms": 264.95,
+            "output_chars": 161,
+            "first_sentence_ms": 222.71
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 264.95
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:09.272Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 54.59,
+            "total_ms": 220.03,
+            "output_chars": 156,
+            "first_sentence_ms": 87
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 220.03
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:11.994Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 152.35,
+            "total_ms": 228.26,
+            "output_chars": 169,
+            "first_sentence_ms": 197.88
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 228.26
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:14.723Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 109.09,
+            "total_ms": 183,
+            "output_chars": 158,
+            "first_sentence_ms": 142.85
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 183
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:17.407Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 56.66,
+            "total_ms": 98.93,
+            "output_chars": 81,
+            "first_sentence_ms": 67.96
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 98.93
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:20.007Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 55.68,
+            "total_ms": 117.77,
+            "output_chars": 163,
+            "first_sentence_ms": 102.85
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 117.77
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:22.626Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 809.62,
+            "total_ms": 876.92,
+            "output_chars": 106,
+            "first_sentence_ms": 823.65
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 876.92
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:26.006Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 556.87,
+            "total_ms": 648.83,
+            "output_chars": 115,
+            "first_sentence_ms": 569.61
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 648.83
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:29.156Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 112.62,
+            "total_ms": 190.06,
+            "output_chars": 164,
+            "first_sentence_ms": 141.42
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 190.06
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:31.848Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 281.48,
+            "total_ms": 333.55,
+            "output_chars": 93,
+            "first_sentence_ms": 312.26
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 333.55
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:34.683Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 193.29,
+            "total_ms": 290.29,
+            "output_chars": 148,
+            "first_sentence_ms": 288.24
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 290.29
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:37.475Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 54.31,
+            "total_ms": 130,
+            "output_chars": 150,
+            "first_sentence_ms": 101.38
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 130
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:40.105Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 112,
+            "total_ms": 143.85,
+            "output_chars": 72,
+            "first_sentence_ms": 115.5
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 143.85
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 54.31,
+          "p50": 113.71,
+          "p90": 309.02,
+          "p95": 569.51,
+          "p99": 761.6,
+          "max": 809.62,
+          "mean": 183.91,
+          "stdev": 187.96
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 98.93,
+          "p50": 220.92,
+          "p90": 374.26,
+          "p95": 660.23,
+          "p99": 833.58,
+          "max": 876.92,
+          "mean": 261.29,
+          "stdev": 188.58
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 72,
+          "p50": 149,
+          "p90": 170.1,
+          "p95": 180.1,
+          "p99": 181.62,
+          "max": 182,
+          "mean": 138.8,
+          "stdev": 33.02
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 67.96,
+          "p50": 163.01,
+          "p90": 341.12,
+          "p95": 582.31,
+          "p99": 775.38,
+          "max": 823.65,
+          "mean": 220.82,
+          "stdev": 183.72
+        }
+      }
+    },
+    {
+      "id": "groq-allam-2-7b",
+      "kind": "llm",
+      "config": {
+        "id": "groq-allam-2-7b",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "groq",
+        "model": "allam-2-7b"
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:10:40.250Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 265.83,
+            "total_ms": 269.21,
+            "output_chars": 137,
+            "first_sentence_ms": 265.9
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 269.21
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:10:43.020Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 364.25,
+            "total_ms": 401.01,
+            "output_chars": 221,
+            "first_sentence_ms": 390.64
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 401.01
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:45.923Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 228.26,
+            "total_ms": 251.86,
+            "output_chars": 141,
+            "first_sentence_ms": 238.52
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 251.86
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:48.677Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 227.5,
+            "total_ms": 249.41,
+            "output_chars": 136,
+            "first_sentence_ms": 238.99
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 249.41
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:51.428Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 393.94,
+            "total_ms": 420.36,
+            "output_chars": 151,
+            "first_sentence_ms": 400.73
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 420.36
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:54.350Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 233.02,
+            "total_ms": 248.1,
+            "output_chars": 95,
+            "first_sentence_ms": 240.9
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 248.1
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:57.099Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 237.16,
+            "total_ms": 266.38,
+            "output_chars": 175,
+            "first_sentence_ms": 244.24
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 266.38
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:10:59.867Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 232.87,
+            "total_ms": 248.42,
+            "output_chars": 101,
+            "first_sentence_ms": 245.66
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 248.42
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:02.617Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 239.98,
+            "total_ms": 267.08,
+            "output_chars": 156,
+            "first_sentence_ms": 256.15
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 267.08
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:05.386Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 236.53,
+            "total_ms": 253.78,
+            "output_chars": 115,
+            "first_sentence_ms": 244.84
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 253.78
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:08.142Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 232.02,
+            "total_ms": 259.68,
+            "output_chars": 169,
+            "first_sentence_ms": 237.6
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 259.68
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:10.904Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 232.88,
+            "total_ms": 280.02,
+            "output_chars": 255,
+            "first_sentence_ms": 241.07
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 280.02
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:13.685Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 241.76,
+            "total_ms": 260.55,
+            "output_chars": 122,
+            "first_sentence_ms": 258.45
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 260.55
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:16.448Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 233.21,
+            "total_ms": 245.25,
+            "output_chars": 86,
+            "first_sentence_ms": 242.97
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 245.25
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:19.195Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 262.03,
+            "total_ms": 282.23,
+            "output_chars": 133,
+            "first_sentence_ms": 280.49
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 282.23
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:21.979Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 322.12,
+            "total_ms": 346.89,
+            "output_chars": 181,
+            "first_sentence_ms": 338.73
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 346.89
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:24.827Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 235.15,
+            "total_ms": 250.78,
+            "output_chars": 86,
+            "first_sentence_ms": 243.32
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 250.78
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:27.579Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 230.48,
+            "total_ms": 249.36,
+            "output_chars": 123,
+            "first_sentence_ms": 246.97
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 249.36
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:30.330Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 235.05,
+            "total_ms": 249.08,
+            "output_chars": 97,
+            "first_sentence_ms": 237.86
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 249.08
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:33.081Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 231.09,
+            "total_ms": 249.63,
+            "output_chars": 102,
+            "first_sentence_ms": 238.21
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 249.63
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:35.832Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 233.62,
+            "total_ms": 263.81,
+            "output_chars": 189,
+            "first_sentence_ms": 237.34
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 263.81
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:38.598Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 236.57,
+            "total_ms": 254.96,
+            "output_chars": 128,
+            "first_sentence_ms": 249.45
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 254.96
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 227.5,
+          "p50": 234.34,
+          "p90": 268.04,
+          "p95": 325.71,
+          "p99": 380.29,
+          "max": 393.94,
+          "mean": 247.76,
+          "stdev": 40.11
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 245.25,
+          "p50": 254.37,
+          "p90": 288.7,
+          "p95": 350.56,
+          "p99": 406.4,
+          "max": 420.36,
+          "mean": 269.88,
+          "stdev": 41.97
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 86,
+          "p50": 130.5,
+          "p90": 181.8,
+          "p95": 192.3,
+          "p99": 242.46,
+          "max": 255,
+          "mean": 137.05,
+          "stdev": 42.11
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 237.34,
+          "p50": 243.78,
+          "p90": 286.31,
+          "p95": 341.83,
+          "p99": 388.95,
+          "max": 400.73,
+          "mean": 258.12,
+          "stdev": 40.72
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-5-4-nano",
+      "kind": "llm",
+      "config": {
+        "id": "openai-gpt-5-4-nano",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "openai",
+        "model": "gpt-5.4-nano",
+        "options": {
+          "reasoning_effort": "none"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:11:38.853Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 773.38,
+            "total_ms": 923.68,
+            "output_chars": 112,
+            "first_sentence_ms": 800.56
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 923.68
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:11:42.279Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 670.53,
+            "total_ms": 1032.93,
+            "output_chars": 131,
+            "first_sentence_ms": 698.91
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 1032.93
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:45.814Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 380.14,
+            "total_ms": 591.03,
+            "output_chars": 140,
+            "first_sentence_ms": 408.61
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 591.03
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:48.908Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 467.77,
+            "total_ms": 646.56,
+            "output_chars": 116,
+            "first_sentence_ms": 499.02
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 646.56
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:52.057Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 465.05,
+            "total_ms": 696.23,
+            "output_chars": 161,
+            "first_sentence_ms": 571.61
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 696.23
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:55.254Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 486.72,
+            "total_ms": 662.16,
+            "output_chars": 129,
+            "first_sentence_ms": 514.66
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 662.16
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:11:58.418Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 491.12,
+            "total_ms": 722.02,
+            "output_chars": 198,
+            "first_sentence_ms": 648.97
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 722.02
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:01.642Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 359.45,
+            "total_ms": 555.77,
+            "output_chars": 164,
+            "first_sentence_ms": 461.17
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 555.77
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:04.700Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 785.87,
+            "total_ms": 1017.36,
+            "output_chars": 105,
+            "first_sentence_ms": 826.96
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 1017.36
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:08.219Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 470.33,
+            "total_ms": 756.59,
+            "output_chars": 195,
+            "first_sentence_ms": 611.63
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 756.59
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:11.478Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 366.14,
+            "total_ms": 544.18,
+            "output_chars": 113,
+            "first_sentence_ms": 399.17
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 544.18
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:14.524Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 369.83,
+            "total_ms": 921.22,
+            "output_chars": 195,
+            "first_sentence_ms": 817.38
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 921.22
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:17.947Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 439.55,
+            "total_ms": 729.03,
+            "output_chars": 220,
+            "first_sentence_ms": 610.34
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 729.03
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:21.178Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 380.8,
+            "total_ms": 666.67,
+            "output_chars": 214,
+            "first_sentence_ms": 506.95
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 666.67
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:24.346Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 487.67,
+            "total_ms": 721.53,
+            "output_chars": 184,
+            "first_sentence_ms": 609.7
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 721.53
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:27.570Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 448.85,
+            "total_ms": 621.61,
+            "output_chars": 109,
+            "first_sentence_ms": 483.52
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 621.61
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:30.694Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 423.37,
+            "total_ms": 624.16,
+            "output_chars": 129,
+            "first_sentence_ms": 456.86
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 624.16
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:33.821Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 450.23,
+            "total_ms": 629.46,
+            "output_chars": 131,
+            "first_sentence_ms": 483.75
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 629.46
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:36.953Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 1076.98,
+            "total_ms": 1235.86,
+            "output_chars": 128,
+            "first_sentence_ms": 1077.05
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 1235.86
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:40.691Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 396.8,
+            "total_ms": 564.51,
+            "output_chars": 120,
+            "first_sentence_ms": 423.17
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 564.51
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:43.757Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 446.96,
+            "total_ms": 562.64,
+            "output_chars": 151,
+            "first_sentence_ms": 456.05
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 562.64
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:46.821Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 374.63,
+            "total_ms": 570.24,
+            "output_chars": 164,
+            "first_sentence_ms": 477.88
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 570.24
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 359.45,
+          "p50": 447.91,
+          "p90": 520.6,
+          "p95": 800.43,
+          "p99": 1021.67,
+          "max": 1076.98,
+          "mean": 478.41,
+          "stdev": 167.94
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 544.18,
+          "p50": 654.36,
+          "p90": 930.83,
+          "p95": 1028.29,
+          "p99": 1194.34,
+          "max": 1235.86,
+          "mean": 701.94,
+          "stdev": 173.97
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 105,
+          "p50": 145.5,
+          "p90": 199.6,
+          "p95": 214.3,
+          "p99": 218.86,
+          "max": 220,
+          "mean": 153.3,
+          "stdev": 36.82
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 399.17,
+          "p50": 502.99,
+          "p90": 818.34,
+          "p95": 839.46,
+          "p99": 1029.53,
+          "max": 1077.05,
+          "mean": 567.22,
+          "stdev": 169.4
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-5-4-mini",
+      "kind": "llm",
+      "config": {
+        "id": "openai-gpt-5-4-mini",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "openai",
+        "model": "gpt-5.4-mini",
+        "options": {
+          "reasoning_effort": "none"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:12:47.392Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 427.05,
+            "total_ms": 580.89,
+            "output_chars": 108,
+            "first_sentence_ms": 454.59
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 580.89
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:12:50.475Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 672.49,
+            "total_ms": 833.97,
+            "output_chars": 114,
+            "first_sentence_ms": 694.85
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 833.97
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:53.811Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 423.36,
+            "total_ms": 561.05,
+            "output_chars": 105,
+            "first_sentence_ms": 454.91
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 561.05
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:12:56.874Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 624.71,
+            "total_ms": 831.96,
+            "output_chars": 102,
+            "first_sentence_ms": 710.17
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 831.96
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:00.209Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 417.85,
+            "total_ms": 579.79,
+            "output_chars": 115,
+            "first_sentence_ms": 446.27
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 579.79
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:03.291Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 488.51,
+            "total_ms": 645,
+            "output_chars": 87,
+            "first_sentence_ms": 549.79
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 645
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:06.438Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 404.59,
+            "total_ms": 580.5,
+            "output_chars": 108,
+            "first_sentence_ms": 420.38
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 580.5
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:09.520Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 457.23,
+            "total_ms": 624.49,
+            "output_chars": 104,
+            "first_sentence_ms": 486.68
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 624.49
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:12.647Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 533.63,
+            "total_ms": 716.51,
+            "output_chars": 106,
+            "first_sentence_ms": 564.28
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 716.51
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:15.865Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 395.71,
+            "total_ms": 609.63,
+            "output_chars": 136,
+            "first_sentence_ms": 422.16
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 609.63
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:18.977Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 418.62,
+            "total_ms": 577.49,
+            "output_chars": 114,
+            "first_sentence_ms": 452.19
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 577.49
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:22.056Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 473.1,
+            "total_ms": 655,
+            "output_chars": 110,
+            "first_sentence_ms": 502.43
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 655
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:25.213Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 362.22,
+            "total_ms": 617.85,
+            "output_chars": 179,
+            "first_sentence_ms": 391.97
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 617.85
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:28.334Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 463.42,
+            "total_ms": 645.38,
+            "output_chars": 114,
+            "first_sentence_ms": 482.05
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 645.38
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:31.481Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 423.33,
+            "total_ms": 574.85,
+            "output_chars": 110,
+            "first_sentence_ms": 442.47
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 574.85
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:34.558Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 419.67,
+            "total_ms": 612.74,
+            "output_chars": 114,
+            "first_sentence_ms": 447.11
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 612.74
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:37.672Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 434.21,
+            "total_ms": 574.56,
+            "output_chars": 76,
+            "first_sentence_ms": 461.93
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 574.56
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:40.748Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 419.06,
+            "total_ms": 628.3,
+            "output_chars": 108,
+            "first_sentence_ms": 453.68
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 628.3
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:43.878Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 506.73,
+            "total_ms": 672.56,
+            "output_chars": 115,
+            "first_sentence_ms": 549.31
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 672.56
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:47.052Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 632.62,
+            "total_ms": 868.59,
+            "output_chars": 108,
+            "first_sentence_ms": 673.84
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 868.59
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:50.423Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 491.21,
+            "total_ms": 705.75,
+            "output_chars": 129,
+            "first_sentence_ms": 506.52
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 705.75
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:13:53.631Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 605.91,
+            "total_ms": 832.03,
+            "output_chars": 149,
+            "first_sentence_ms": 630.19
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 832.03
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 362.22,
+          "p50": 445.72,
+          "p90": 607.79,
+          "p95": 625.11,
+          "p99": 631.12,
+          "max": 632.62,
+          "mean": 469.78,
+          "stdev": 77.05
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 561.05,
+          "p50": 626.4,
+          "p90": 831.97,
+          "p95": 833.86,
+          "p99": 861.64,
+          "max": 868.59,
+          "mean": 655.7,
+          "stdev": 92.03
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 76,
+          "p50": 110,
+          "p90": 137.3,
+          "p95": 150.5,
+          "p99": 173.3,
+          "max": 179,
+          "mean": 114.45,
+          "stdev": 21.59
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 391.97,
+          "p50": 471.99,
+          "p90": 634.56,
+          "p95": 675.66,
+          "p99": 703.27,
+          "max": 710.17,
+          "mean": 502.42,
+          "stdev": 86.39
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-4-1-mini",
+      "kind": "llm",
+      "config": {
+        "id": "openai-gpt-4-1-mini",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "openai",
+        "model": "gpt-4.1-mini"
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:13:54.464Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 412.19,
+            "total_ms": 727.27,
+            "output_chars": 104,
+            "first_sentence_ms": 460.45
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 727.27
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:13:57.693Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 559.76,
+            "total_ms": 816.09,
+            "output_chars": 110,
+            "first_sentence_ms": 613.09
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 816.09
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:01.012Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 461.46,
+            "total_ms": 682.76,
+            "output_chars": 95,
+            "first_sentence_ms": 504.83
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 682.76
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:04.196Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 407.65,
+            "total_ms": 817.17,
+            "output_chars": 129,
+            "first_sentence_ms": 450.05
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 817.17
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:07.516Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 447.31,
+            "total_ms": 885.57,
+            "output_chars": 104,
+            "first_sentence_ms": 487.35
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 885.57
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:10.904Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 454.04,
+            "total_ms": 968.82,
+            "output_chars": 125,
+            "first_sentence_ms": 573.5
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 968.82
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:14.375Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 433.34,
+            "total_ms": 865.84,
+            "output_chars": 101,
+            "first_sentence_ms": 490.69
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 865.84
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:17.743Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 449.48,
+            "total_ms": 881,
+            "output_chars": 112,
+            "first_sentence_ms": 515.47
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 881
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:21.126Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 455.48,
+            "total_ms": 737.68,
+            "output_chars": 77,
+            "first_sentence_ms": 505.94
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 737.68
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:24.366Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 466.68,
+            "total_ms": 1029.95,
+            "output_chars": 140,
+            "first_sentence_ms": 587.61
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 1029.95
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:27.899Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 599.14,
+            "total_ms": 1014.91,
+            "output_chars": 129,
+            "first_sentence_ms": 656.1
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 1014.91
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:31.415Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 450.64,
+            "total_ms": 769.56,
+            "output_chars": 72,
+            "first_sentence_ms": 522.03
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 769.56
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:34.686Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 574.58,
+            "total_ms": 898.93,
+            "output_chars": 87,
+            "first_sentence_ms": 651.7
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 898.93
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:38.087Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 530.13,
+            "total_ms": 921.64,
+            "output_chars": 72,
+            "first_sentence_ms": 642.72
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 921.64
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:41.512Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 477.3,
+            "total_ms": 938.2,
+            "output_chars": 104,
+            "first_sentence_ms": 575.07
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 938.2
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:44.952Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 554.42,
+            "total_ms": 901.58,
+            "output_chars": 95,
+            "first_sentence_ms": 647.22
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 901.58
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:48.356Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 491.46,
+            "total_ms": 974.29,
+            "output_chars": 122,
+            "first_sentence_ms": 615.28
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 974.29
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:51.830Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 377.93,
+            "total_ms": 572.14,
+            "output_chars": 77,
+            "first_sentence_ms": 396.81
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 572.14
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:54.903Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 467.22,
+            "total_ms": 978.26,
+            "output_chars": 124,
+            "first_sentence_ms": 516.96
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 978.26
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:14:58.384Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 413.47,
+            "total_ms": 779.54,
+            "output_chars": 104,
+            "first_sentence_ms": 519.45
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 779.54
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:01.666Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 414.71,
+            "total_ms": 848.48,
+            "output_chars": 95,
+            "first_sentence_ms": 468.28
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 848.48
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:05.017Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 533.64,
+            "total_ms": 879.86,
+            "output_chars": 99,
+            "first_sentence_ms": 593.33
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 879.86
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 377.93,
+          "p50": 458.47,
+          "p90": 556.44,
+          "p95": 575.81,
+          "p99": 594.47,
+          "max": 599.14,
+          "mean": 473,
+          "stdev": 58.3
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 572.14,
+          "p50": 883.29,
+          "p90": 981.93,
+          "p95": 1015.66,
+          "p99": 1027.09,
+          "max": 1029.95,
+          "mean": 867.31,
+          "stdev": 114.99
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 72,
+          "p50": 102.5,
+          "p90": 129,
+          "p95": 129.55,
+          "p99": 137.91,
+          "max": 140,
+          "mean": 103.15,
+          "stdev": 20.3
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 396.81,
+          "p50": 520.74,
+          "p90": 647.67,
+          "p95": 651.92,
+          "p99": 655.26,
+          "max": 656.1,
+          "mean": 546.02,
+          "stdev": 73.85
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-4o-mini",
+      "kind": "llm",
+      "config": {
+        "id": "openai-gpt-4o-mini",
+        "kind": "llm",
+        "input": "booking-question",
+        "provider": "openai",
+        "model": "gpt-4o-mini"
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "not probed (client is behind an HTTPS proxy; a direct handshake would not reflect the request path)"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:15:05.897Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 458.53,
+            "total_ms": 882.12,
+            "output_chars": 141,
+            "first_sentence_ms": 723.11
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 882.12
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T07:15:09.282Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 476.91,
+            "total_ms": 864.18,
+            "output_chars": 171,
+            "first_sentence_ms": 758.38
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 864.18
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:12.649Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 462.69,
+            "total_ms": 749.44,
+            "output_chars": 142,
+            "first_sentence_ms": 740.84
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 749.44
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:15.900Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 413.04,
+            "total_ms": 716.32,
+            "output_chars": 112,
+            "first_sentence_ms": 704.18
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 716.32
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:19.118Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 361.39,
+            "total_ms": 611.17,
+            "output_chars": 106,
+            "first_sentence_ms": 602.79
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 611.17
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:22.231Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 401.6,
+            "total_ms": 791.11,
+            "output_chars": 150,
+            "first_sentence_ms": 661.15
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 791.11
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:25.525Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 398.55,
+            "total_ms": 693.43,
+            "output_chars": 89,
+            "first_sentence_ms": 566.66
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 693.43
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:28.720Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 416.85,
+            "total_ms": 736.21,
+            "output_chars": 140,
+            "first_sentence_ms": 728.28
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 736.21
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:31.958Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 403.39,
+            "total_ms": 684.24,
+            "output_chars": 130,
+            "first_sentence_ms": 673.13
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 684.24
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:35.145Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 376.81,
+            "total_ms": 612.09,
+            "output_chars": 120,
+            "first_sentence_ms": 602.99
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 612.09
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:38.258Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 454.84,
+            "total_ms": 769.37,
+            "output_chars": 134,
+            "first_sentence_ms": 620.28
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 769.37
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:41.530Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 473.6,
+            "total_ms": 724.75,
+            "output_chars": 84,
+            "first_sentence_ms": 544.57
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 724.75
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:44.757Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 397.01,
+            "total_ms": 721.56,
+            "output_chars": 135,
+            "first_sentence_ms": 711.22
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 721.56
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:47.981Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 392.67,
+            "total_ms": 664.55,
+            "output_chars": 79,
+            "first_sentence_ms": 502.87
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 664.55
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:51.148Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 682.37,
+            "total_ms": 917.17,
+            "output_chars": 125,
+            "first_sentence_ms": 906.37
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 917.17
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:54.567Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 393.4,
+            "total_ms": 690.23,
+            "output_chars": 134,
+            "first_sentence_ms": 681.27
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 690.23
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:15:57.758Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 400.47,
+            "total_ms": 679.09,
+            "output_chars": 118,
+            "first_sentence_ms": 659.47
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 679.09
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:16:00.940Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 441.58,
+            "total_ms": 762.31,
+            "output_chars": 92,
+            "first_sentence_ms": 508.63
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 762.31
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:16:04.205Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 487.42,
+            "total_ms": 894.82,
+            "output_chars": 120,
+            "first_sentence_ms": 883.07
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 894.82
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:16:07.602Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 421.13,
+            "total_ms": 660.18,
+            "output_chars": 81,
+            "first_sentence_ms": 462.24
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 660.18
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:16:10.764Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 470.11,
+            "total_ms": 850.31,
+            "output_chars": 133,
+            "first_sentence_ms": 837.57
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 850.31
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T07:16:14.117Z",
+          "ok": true,
+          "metrics": {
+            "ttft_ms": 531.68,
+            "total_ms": 915.57,
+            "output_chars": 132,
+            "first_sentence_ms": 902.29
+          },
+          "spans": [
+            {
+              "stage": "llm",
+              "label": "LLM",
+              "startMs": 0,
+              "endMs": 915.57
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "ttft_ms": {
+          "n": 20,
+          "min": 361.39,
+          "p50": 414.95,
+          "p90": 491.85,
+          "p95": 539.21,
+          "p99": 653.74,
+          "max": 682.37,
+          "mean": 439.03,
+          "stdev": 71.19
+        },
+        "total_ms": {
+          "n": 20,
+          "min": 611.17,
+          "p50": 723.16,
+          "p90": 896.9,
+          "p95": 915.65,
+          "p99": 916.87,
+          "max": 917.17,
+          "mean": 742.2,
+          "stdev": 91.75
+        },
+        "output_chars": {
+          "n": 20,
+          "min": 79,
+          "p50": 122.5,
+          "p90": 140.2,
+          "p95": 142.4,
+          "p99": 148.48,
+          "max": 150,
+          "mean": 117.8,
+          "stdev": 22.06
+        },
+        "first_sentence_ms": {
+          "n": 20,
+          "min": 462.24,
+          "p50": 667.14,
+          "p90": 884.99,
+          "p95": 902.49,
+          "p99": 905.59,
+          "max": 906.37,
+          "mean": 674.99,
+          "stdev": 131.68
+        }
+      }
+    }
+  ]
+}

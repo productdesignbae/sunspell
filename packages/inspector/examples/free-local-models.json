@@ -1,0 +1,12 @@
+{
+  "name": "Open models on your own machine (speech to text and text to speech)",
+  "location": { "label": "My machine — describe it, e.g. MacBook, California" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 500,
+  "sampleRate": 24000,
+  "suites": [
+    { "id": "local-stt", "kind": "stt", "input": "booking-question", "audio": "../fixtures/booking-question.wav", "language": "en", "provider": "openai-compatible", "baseUrl": "http://localhost:8000/v1", "model": "YOUR-LOCAL-STT-MODEL" },
+    { "id": "local-tts", "kind": "tts", "input": "short-reply", "provider": "openai-compatible", "baseUrl": "http://localhost:8880/v1", "model": "YOUR-LOCAL-TTS-MODEL", "voice": "YOUR-VOICE" }
+  ]
+}

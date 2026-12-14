@@ -1,0 +1,19 @@
+{
+  "name": "Full voice turn (speech → reply audio) — example config",
+  "location": { "label": "US West (California)", "cloud": "railway", "region": "us-west2" },
+  "runs": 30,
+  "warmup": 2,
+  "intervalMs": 2500,
+  "suites": [
+    {
+      "id": "whisper+gpt-oss+aura",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../fixtures/booking-question.wav",
+      "language": "en",
+      "stt": { "provider": "groq", "model": "whisper-large-v3-turbo" },
+      "llm": { "provider": "groq", "model": "openai/gpt-oss-20b", "options": { "reasoning_effort": "low" } },
+      "tts": { "provider": "deepgram", "model": "PIN-EXACT-MODEL-ID" }
+    }
+  ]
+}

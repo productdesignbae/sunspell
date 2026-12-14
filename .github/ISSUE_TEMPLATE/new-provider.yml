@@ -1,0 +1,33 @@
+name: New provider or model
+description: Ask for a speech-to-text, language model or text-to-speech provider to be supported.
+labels: [provider]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and model
+      placeholder: "Provider name, exact model id"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options: [Speech to text, Language model, Text to speech, Other]
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to the provider's API documentation
+  - type: checkboxes
+    id: compat
+    attributes:
+      label: Before you ask
+      options:
+        - label: I checked whether it works today with provider `openai-compatible` and its base URL.
+        - label: I am not affiliated with the provider, or I have said so below.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (streaming support, audio format, free tier, affiliation)

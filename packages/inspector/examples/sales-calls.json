@@ -1,0 +1,29 @@
+{
+  "name": "Sales calls: two paid stacks, full voice turn",
+  "location": { "label": "US West (California) — change this to where you run it" },
+  "runs": 50,
+  "warmup": 2,
+  "intervalMs": 750,
+  "suites": [
+    {
+      "id": "stack-a",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../fixtures/booking-question.wav",
+      "language": "en",
+      "stt": { "provider": "deepgram", "model": "PIN-EXACT-MODEL-ID" },
+      "llm": { "provider": "openai", "model": "PIN-EXACT-MODEL-ID" },
+      "tts": { "provider": "cartesia", "model": "PIN-EXACT-MODEL-ID", "voice": "VOICE-UUID" }
+    },
+    {
+      "id": "stack-b",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../fixtures/booking-question.wav",
+      "language": "en",
+      "stt": { "provider": "openai", "model": "PIN-EXACT-MODEL-ID" },
+      "llm": { "provider": "anthropic", "model": "PIN-EXACT-MODEL-ID" },
+      "tts": { "provider": "elevenlabs", "model": "PIN-EXACT-MODEL-ID", "voice": "VOICE-ID" }
+    }
+  ]
+}

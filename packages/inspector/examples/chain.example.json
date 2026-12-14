@@ -1,0 +1,16 @@
+{
+  "name": "LLM → TTS response chain — example config",
+  "location": { "label": "Railway US West", "cloud": "railway", "region": "us-west2" },
+  "runs": 30,
+  "warmup": 2,
+  "intervalMs": 750,
+  "suites": [
+    {
+      "id": "openai+cartesia",
+      "kind": "chain",
+      "input": "booking-question",
+      "llm": { "provider": "openai", "model": "PIN-EXACT-MODEL-ID" },
+      "tts": { "provider": "cartesia", "model": "PIN-EXACT-MODEL-ID", "voice": "VOICE-UUID" }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@sunspell/inspector",
+  "version": "0.1.0",
+  "description": "Voice Latency Inspector — measure, compare and report the latency of voice AI infrastructure with your own keys, from your own region.",
+  "license": "Apache-2.0",
+  "author": "Shiuli Chakravorty <hello@sunspell.co>",
+  "homepage": "https://sunspell.co",
+  "type": "module",
+  "bin": {
+    "sunspell": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "demo": "node src/cli.ts demo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

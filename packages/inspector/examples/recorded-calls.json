@@ -1,0 +1,12 @@
+{
+  "name": "Recorded calls: time to full transcript (batch speech to text)",
+  "location": { "label": "US West (California) — change this to where you run it" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 2500,
+  "suites": [
+    { "id": "whisper-large-v3-turbo", "kind": "stt", "input": "order-status", "audio": "../fixtures/order-status.wav", "language": "en", "provider": "groq", "model": "whisper-large-v3-turbo" },
+    { "id": "openai-stt", "kind": "stt", "input": "order-status", "audio": "../fixtures/order-status.wav", "language": "en", "provider": "openai", "model": "PIN-EXACT-MODEL-ID" },
+    { "id": "deepgram-stt", "kind": "stt", "input": "order-status", "audio": "../fixtures/order-status.wav", "language": "en", "provider": "deepgram", "model": "PIN-EXACT-MODEL-ID" }
+  ]
+}

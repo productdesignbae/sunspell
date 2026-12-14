@@ -1,0 +1,97 @@
+{
+  "name": "From question to first sound: real voice stacks on Groq and OpenAI",
+  "location": {
+    "label": "Sunspell cloud test machine (region not verified)"
+  },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 3500,
+  "suites": [
+    {
+      "id": "groq-whisper-turbo+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../../packages/inspector/fixtures/booking-question.wav",
+      "language": "en",
+      "stt": {
+        "provider": "groq",
+        "model": "whisper-large-v3-turbo"
+      },
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "options": {
+          "reasoning_effort": "low"
+        }
+      },
+      "tts": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-tts",
+        "voice": "alloy"
+      }
+    },
+    {
+      "id": "groq-whisper-turbo+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../../packages/inspector/fixtures/booking-question.wav",
+      "language": "en",
+      "stt": {
+        "provider": "groq",
+        "model": "whisper-large-v3-turbo"
+      },
+      "llm": {
+        "provider": "openai",
+        "model": "gpt-4o-mini"
+      },
+      "tts": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-tts",
+        "voice": "alloy"
+      }
+    },
+    {
+      "id": "openai-gpt-4o-mini-transcribe+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../../packages/inspector/fixtures/booking-question.wav",
+      "language": "en",
+      "stt": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-transcribe"
+      },
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "options": {
+          "reasoning_effort": "low"
+        }
+      },
+      "tts": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-tts",
+        "voice": "alloy"
+      }
+    },
+    {
+      "id": "openai-gpt-4o-mini-transcribe+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "input": "booking-question",
+      "audio": "../../packages/inspector/fixtures/booking-question.wav",
+      "language": "en",
+      "stt": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-transcribe"
+      },
+      "llm": {
+        "provider": "openai",
+        "model": "gpt-4o-mini"
+      },
+      "tts": {
+        "provider": "openai",
+        "model": "gpt-4o-mini-tts",
+        "voice": "alloy"
+      }
+    }
+  ]
+}

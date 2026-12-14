@@ -1,0 +1,12 @@
+{
+  "name": "Local models only: nothing leaves your machine",
+  "location": { "label": "My machine — describe it, e.g. MacBook, California" },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 200,
+  "suites": [
+    { "id": "local-voice", "kind": "tts", "input": "short-reply", "provider": "openai-compatible", "baseUrl": "http://localhost:8880/v1", "model": "espeak-ng", "voice": "en-us" },
+    { "id": "local-llm", "kind": "llm", "input": "booking-question", "provider": "openai-compatible", "baseUrl": "http://localhost:11434/v1", "model": "YOUR-LOCAL-LLM" },
+    { "id": "local-stt", "kind": "stt", "input": "booking-question", "audio": "../fixtures/booking-question.wav", "language": "en", "provider": "openai-compatible", "baseUrl": "http://localhost:8000/v1", "model": "YOUR-LOCAL-STT-MODEL" }
+  ]
+}

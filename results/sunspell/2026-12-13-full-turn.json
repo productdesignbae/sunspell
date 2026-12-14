@@ -1,0 +1,5710 @@
+{
+  "schema": "sunspell.run/0.3",
+  "id": "2bc1c15f-78cc-4e8d-ad7a-9b178eaddd57",
+  "name": "From question to first sound: real voice stacks on Groq and OpenAI",
+  "tool": {
+    "name": "@sunspell/inspector",
+    "version": "0.1.0",
+    "commit": "61074f1"
+  },
+  "startedAt": "2026-12-13T20:20:23.640Z",
+  "finishedAt": "2026-12-13T20:28:12.521Z",
+  "simulated": false,
+  "environment": {
+    "location": {
+      "label": "Sunspell cloud test machine (region not verified)"
+    },
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "settings": {
+    "runs": 20,
+    "warmup": 2,
+    "intervalMs": 3500,
+    "timeoutMs": 20000,
+    "maxTokens": 120,
+    "sampleRate": 24000
+  },
+  "suites": [
+    {
+      "id": "groq-whisper-turbo+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "config": {
+        "id": "groq-whisper-turbo+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+        "kind": "turn",
+        "input": "booking-question",
+        "audio": "../../packages/inspector/fixtures/booking-question.wav",
+        "language": "en",
+        "stt": {
+          "provider": "groq",
+          "model": "whisper-large-v3-turbo"
+        },
+        "llm": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "options": {
+            "reasoning_effort": "low"
+          }
+        },
+        "tts": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-tts",
+          "voice": "alloy"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106,
+        "audio": {
+          "source": "file",
+          "ms": 6501.63,
+          "sampleRate": 16000,
+          "sha256": "6aae6bc8cfdeb0fd3cce93f924700ce18d19ef72e167abe1c3042c8466ed112d"
+        }
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:20:23.644Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 614.87,
+            "llm_ttft_ms": 91.23,
+            "llm_first_sentence_ms": 98.86,
+            "tts_ttfb_ms": 1370.65,
+            "turn_ms": 2084.39,
+            "llm_total_ms": 118.33,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2084.39
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 614.87
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 614.87,
+              "endMs": 706.1
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 706.1,
+              "endMs": 713.74
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 713.74,
+              "endMs": 2084.39
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 614.87,
+              "endMs": 733.2
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 713.74,
+              "endMs": 2396.17
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:20:29.542Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 267.03,
+            "llm_ttft_ms": 154.25,
+            "llm_first_sentence_ms": 155.57,
+            "tts_ttfb_ms": 1633.9,
+            "turn_ms": 2056.5,
+            "llm_total_ms": 211.22,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2056.5
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 267.03
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 267.03,
+              "endMs": 421.28
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 421.28,
+              "endMs": 422.6
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 422.6,
+              "endMs": 2056.5
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 267.03,
+              "endMs": 478.24
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 422.6,
+              "endMs": 2177.93
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:20:35.222Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 274.93,
+            "llm_ttft_ms": 157.65,
+            "llm_first_sentence_ms": 164.08,
+            "tts_ttfb_ms": 958.77,
+            "turn_ms": 1397.79,
+            "llm_total_ms": 185.17,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1397.79
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 274.93
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 274.93,
+              "endMs": 432.59
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 432.59,
+              "endMs": 439.02
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 439.02,
+              "endMs": 1397.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 274.93,
+              "endMs": 460.1
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 439.02,
+              "endMs": 1656.76
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:20:40.380Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 262.33,
+            "llm_ttft_ms": 152.75,
+            "llm_first_sentence_ms": 153.81,
+            "tts_ttfb_ms": 1366.77,
+            "turn_ms": 1782.9,
+            "llm_total_ms": 189.75,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1782.9
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 262.33
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 262.33,
+              "endMs": 415.08
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 415.08,
+              "endMs": 416.14
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 416.14,
+              "endMs": 1782.9
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 262.33,
+              "endMs": 452.08
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 416.14,
+              "endMs": 1924.31
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:20:45.806Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 417.14,
+            "llm_ttft_ms": 157.58,
+            "llm_first_sentence_ms": 159.28,
+            "tts_ttfb_ms": 367.82,
+            "turn_ms": 944.24,
+            "llm_total_ms": 192.73,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 944.24
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 417.14
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 417.14,
+              "endMs": 574.72
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 574.72,
+              "endMs": 576.42
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 576.42,
+              "endMs": 944.24
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 417.14,
+              "endMs": 609.87
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 576.42,
+              "endMs": 1027.59
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:20:50.337Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 167.61,
+            "llm_ttft_ms": 210.41,
+            "llm_first_sentence_ms": 215.59,
+            "tts_ttfb_ms": 736.51,
+            "turn_ms": 1119.71,
+            "llm_total_ms": 242.76,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1119.71
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 167.61
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 167.61,
+              "endMs": 378.02
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 378.02,
+              "endMs": 383.2
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 383.2,
+              "endMs": 1119.71
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 167.61,
+              "endMs": 410.37
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 383.2,
+              "endMs": 1301.33
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:20:55.139Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 276.44,
+            "llm_ttft_ms": 158.06,
+            "llm_first_sentence_ms": 159.1,
+            "tts_ttfb_ms": 737.66,
+            "turn_ms": 1173.2,
+            "llm_total_ms": 192.3,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1173.2
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 276.44
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 276.44,
+              "endMs": 434.5
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 434.5,
+              "endMs": 435.54
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 435.54,
+              "endMs": 1173.2
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 276.44,
+              "endMs": 468.75
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 435.54,
+              "endMs": 1382.83
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:00.022Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 246.86,
+            "llm_ttft_ms": 156.6,
+            "llm_first_sentence_ms": 158.15,
+            "tts_ttfb_ms": 508.86,
+            "turn_ms": 913.87,
+            "llm_total_ms": 192.87,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 913.87
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 246.86
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 246.86,
+              "endMs": 403.46
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 403.46,
+              "endMs": 405.01
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 405.01,
+              "endMs": 913.87
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 246.86,
+              "endMs": 439.73
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 405.01,
+              "endMs": 1020.43
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:04.543Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 263.93,
+            "llm_ttft_ms": 178.97,
+            "llm_first_sentence_ms": 181.66,
+            "tts_ttfb_ms": 1010.88,
+            "turn_ms": 1456.48,
+            "llm_total_ms": 210.17,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1585.02
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 263.93
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 263.93,
+              "endMs": 442.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 442.91,
+              "endMs": 445.59
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 445.59,
+              "endMs": 1456.48
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1456.48,
+              "endMs": 1585.02
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 263.93,
+              "endMs": 474.1
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 445.59,
+              "endMs": 1591.48
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:09.635Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 261.74,
+            "llm_ttft_ms": 290.63,
+            "llm_first_sentence_ms": 299.52,
+            "tts_ttfb_ms": 932.76,
+            "turn_ms": 1494.03,
+            "llm_total_ms": 325.31,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1494.03
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 261.74
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 261.74,
+              "endMs": 552.37
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 552.37,
+              "endMs": 561.26
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 561.26,
+              "endMs": 1494.03
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 261.74,
+              "endMs": 587.05
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 561.26,
+              "endMs": 1958.1
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:15.095Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 270.25,
+            "llm_ttft_ms": 164.41,
+            "llm_first_sentence_ms": 169.37,
+            "tts_ttfb_ms": 1175.3,
+            "turn_ms": 1614.92,
+            "llm_total_ms": 187.63,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1978.96
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 270.25
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 270.25,
+              "endMs": 434.67
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 434.67,
+              "endMs": 439.62
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 439.62,
+              "endMs": 1614.92
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1614.92,
+              "endMs": 1978.96
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 270.25,
+              "endMs": 457.88
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 439.62,
+              "endMs": 1986.9
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:20.583Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 326.42,
+            "llm_ttft_ms": 157.32,
+            "llm_first_sentence_ms": 161.62,
+            "tts_ttfb_ms": 459.34,
+            "turn_ms": 947.39,
+            "llm_total_ms": 195.51,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 947.39
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 326.42
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 326.42,
+              "endMs": 483.74
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 483.74,
+              "endMs": 488.04
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 488.04,
+              "endMs": 947.39
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 326.42,
+              "endMs": 521.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 488.04,
+              "endMs": 1024.42
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:25.111Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 253.7,
+            "llm_ttft_ms": 230.19,
+            "llm_first_sentence_ms": 236.53,
+            "tts_ttfb_ms": 394.18,
+            "turn_ms": 884.41,
+            "llm_total_ms": 251.59,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1141.26
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 253.7
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 253.7,
+              "endMs": 483.89
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 483.89,
+              "endMs": 490.23
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 490.23,
+              "endMs": 884.41
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 884.41,
+              "endMs": 1141.26
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 253.7,
+              "endMs": 505.29
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 490.23,
+              "endMs": 1148.38
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:29.760Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 269.19,
+            "llm_ttft_ms": 319.98,
+            "llm_first_sentence_ms": 327.79,
+            "tts_ttfb_ms": 943.92,
+            "turn_ms": 1540.9,
+            "llm_total_ms": 361.05,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1789.49
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 269.19
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 269.19,
+              "endMs": 589.16
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 589.16,
+              "endMs": 596.98
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 596.98,
+              "endMs": 1540.9
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1540.9,
+              "endMs": 1789.49
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 269.19,
+              "endMs": 630.23
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 596.98,
+              "endMs": 1801.85
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:35.063Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 515.42,
+            "llm_ttft_ms": 296.71,
+            "llm_first_sentence_ms": 311.9,
+            "tts_ttfb_ms": 556.91,
+            "turn_ms": 1384.23,
+            "llm_total_ms": 324.13,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1777.07
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 515.42
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 515.42,
+              "endMs": 812.13
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 812.13,
+              "endMs": 827.32
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 827.32,
+              "endMs": 1384.23
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1384.23,
+              "endMs": 1777.07
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 515.42,
+              "endMs": 839.55
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 827.32,
+              "endMs": 1980.74
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:40.546Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 264.24,
+            "llm_ttft_ms": 319.91,
+            "llm_first_sentence_ms": 323.75,
+            "tts_ttfb_ms": 917.41,
+            "turn_ms": 1505.41,
+            "llm_total_ms": 360.08,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1600.95
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 264.24
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 264.24,
+              "endMs": 584.15
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 584.15,
+              "endMs": 587.99
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 587.99,
+              "endMs": 1505.41
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1505.41,
+              "endMs": 1600.95
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 264.24,
+              "endMs": 624.32
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 587.99,
+              "endMs": 1608.7
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:45.656Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 370.22,
+            "llm_ttft_ms": 307.15,
+            "llm_first_sentence_ms": 307.16,
+            "tts_ttfb_ms": 797.35,
+            "turn_ms": 1474.73,
+            "llm_total_ms": 338.38,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1641.26
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 370.22
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 370.22,
+              "endMs": 677.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 677.36,
+              "endMs": 677.38
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 677.38,
+              "endMs": 1474.73
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1474.73,
+              "endMs": 1641.26
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 370.22,
+              "endMs": 708.6
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 677.38,
+              "endMs": 1646.36
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:50.802Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 280.97,
+            "llm_ttft_ms": 161.04,
+            "llm_first_sentence_ms": 166.78,
+            "tts_ttfb_ms": 563.16,
+            "turn_ms": 1010.9,
+            "llm_total_ms": 188.78,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1010.9
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 280.97
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 280.97,
+              "endMs": 442
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 442,
+              "endMs": 447.74
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 447.74,
+              "endMs": 1010.9
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 280.97,
+              "endMs": 469.74
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 447.74,
+              "endMs": 1080.24
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:21:55.383Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 372.55,
+            "llm_ttft_ms": 83.4,
+            "llm_first_sentence_ms": 89.57,
+            "tts_ttfb_ms": 641.62,
+            "turn_ms": 1103.74,
+            "llm_total_ms": 115.19,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1103.74
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 372.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 372.55,
+              "endMs": 455.95
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 455.95,
+              "endMs": 462.12
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 462.12,
+              "endMs": 1103.74
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 372.55,
+              "endMs": 487.74
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 462.12,
+              "endMs": 1322.69
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:00.206Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 254.81,
+            "llm_ttft_ms": 322.89,
+            "llm_first_sentence_ms": 323.94,
+            "tts_ttfb_ms": 683.22,
+            "turn_ms": 1261.97,
+            "llm_total_ms": 359.36,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1262.06
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 254.81
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 254.81,
+              "endMs": 577.69
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 577.69,
+              "endMs": 578.75
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 578.75,
+              "endMs": 1261.97
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1261.97,
+              "endMs": 1262.06
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 254.81,
+              "endMs": 614.17
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 578.75,
+              "endMs": 1356.01
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:05.063Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 271.34,
+            "llm_ttft_ms": 169.38,
+            "llm_first_sentence_ms": 177,
+            "tts_ttfb_ms": 530.33,
+            "turn_ms": 978.68,
+            "llm_total_ms": 198.02,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 978.85
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 271.34
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 271.34,
+              "endMs": 440.73
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 440.73,
+              "endMs": 448.34
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 448.34,
+              "endMs": 978.68
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 978.68,
+              "endMs": 978.85
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 271.34,
+              "endMs": 469.36
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 448.34,
+              "endMs": 1153.34
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:09.717Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 270.36,
+            "llm_ttft_ms": 151.79,
+            "llm_first_sentence_ms": 160.25,
+            "tts_ttfb_ms": 835.7,
+            "turn_ms": 1266.3,
+            "llm_total_ms": 171.01,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1493.99
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 270.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 270.36,
+              "endMs": 422.15
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 422.15,
+              "endMs": 430.61
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 430.61,
+              "endMs": 1266.3
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1266.3,
+              "endMs": 1493.99
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 270.36,
+              "endMs": 441.37
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 430.61,
+              "endMs": 1505.11
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "stt_ms": {
+          "n": 20,
+          "min": 167.61,
+          "p50": 270.31,
+          "p90": 377.01,
+          "p95": 422.05,
+          "p99": 496.75,
+          "max": 515.42,
+          "mean": 294.52,
+          "stdev": 74.52
+        },
+        "llm_ttft_ms": {
+          "n": 20,
+          "min": 83.4,
+          "p50": 166.9,
+          "p90": 319.92,
+          "p95": 320.13,
+          "p99": 322.34,
+          "max": 322.89,
+          "mean": 207.34,
+          "stdev": 74.07
+        },
+        "llm_first_sentence_ms": {
+          "n": 20,
+          "min": 89.57,
+          "p50": 173.19,
+          "p90": 323.77,
+          "p95": 324.13,
+          "p99": 327.06,
+          "max": 327.79,
+          "mean": 212.34,
+          "stdev": 74.73
+        },
+        "tts_ttfb_ms": {
+          "n": 20,
+          "min": 367.82,
+          "p50": 737.09,
+          "p90": 1027.32,
+          "p95": 1184.87,
+          "p99": 1330.39,
+          "max": 1366.77,
+          "mean": 755.92,
+          "stdev": 264.89
+        },
+        "turn_ms": {
+          "n": 20,
+          "min": 884.41,
+          "p50": 1264.14,
+          "p90": 1548.3,
+          "p95": 1623.32,
+          "p99": 1750.98,
+          "max": 1782.9,
+          "mean": 1262.79,
+          "stdev": 267.88
+        },
+        "llm_total_ms": {
+          "n": 20,
+          "min": 115.19,
+          "p50": 196.77,
+          "p90": 359.43,
+          "p95": 360.13,
+          "p99": 360.87,
+          "max": 361.05,
+          "mean": 239.09,
+          "stdev": 76.11
+        },
+        "audio_ms": {
+          "n": 20,
+          "min": 6501.63,
+          "p50": 6501.63,
+          "p90": 6501.63,
+          "p95": 6501.63,
+          "p99": 6501.63,
+          "max": 6501.63,
+          "mean": 6501.63,
+          "stdev": 0
+        },
+        "transcript_words": {
+          "n": 20,
+          "min": 20,
+          "p50": 20,
+          "p90": 20,
+          "p95": 20,
+          "p99": 20,
+          "max": 20,
+          "mean": 20,
+          "stdev": 0
+        },
+        "turn_audible_ms": {
+          "n": 20,
+          "min": 913.87,
+          "p50": 1329.93,
+          "p90": 1783.56,
+          "p95": 1798.96,
+          "p99": 1942.96,
+          "max": 1978.96,
+          "mean": 1356.83,
+          "stdev": 337.98
+        }
+      }
+    },
+    {
+      "id": "groq-whisper-turbo+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "config": {
+        "id": "groq-whisper-turbo+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+        "kind": "turn",
+        "input": "booking-question",
+        "audio": "../../packages/inspector/fixtures/booking-question.wav",
+        "language": "en",
+        "stt": {
+          "provider": "groq",
+          "model": "whisper-large-v3-turbo"
+        },
+        "llm": {
+          "provider": "openai",
+          "model": "gpt-4o-mini"
+        },
+        "tts": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-tts",
+          "voice": "alloy"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106,
+        "audio": {
+          "source": "file",
+          "ms": 6501.63,
+          "sampleRate": 16000,
+          "sha256": "6aae6bc8cfdeb0fd3cce93f924700ce18d19ef72e167abe1c3042c8466ed112d"
+        }
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:22:11.223Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 276.8,
+            "llm_ttft_ms": 866.23,
+            "llm_first_sentence_ms": 1157.93,
+            "tts_ttfb_ms": 439.82,
+            "turn_ms": 1874.55,
+            "llm_total_ms": 1171.9,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2194.51
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 276.8
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 276.8,
+              "endMs": 1143.03
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1143.03,
+              "endMs": 1434.73
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1434.73,
+              "endMs": 1874.55
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1874.55,
+              "endMs": 2194.51
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 276.8,
+              "endMs": 1448.7
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1434.73,
+              "endMs": 2735.6
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:22:17.459Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 318.95,
+            "llm_ttft_ms": 718.82,
+            "llm_first_sentence_ms": 1080.54,
+            "tts_ttfb_ms": 1248.43,
+            "turn_ms": 2647.92,
+            "llm_total_ms": 1090.89,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2647.92
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 318.95
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 318.95,
+              "endMs": 1037.77
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1037.77,
+              "endMs": 1399.49
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1399.49,
+              "endMs": 2647.92
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 318.95,
+              "endMs": 1409.84
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1399.49,
+              "endMs": 3304.94
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:24.265Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 472.08,
+            "llm_ttft_ms": 822.51,
+            "llm_first_sentence_ms": 892.56,
+            "tts_ttfb_ms": 663.95,
+            "turn_ms": 2028.59,
+            "llm_total_ms": 1024.22,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2319.02
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 472.08
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 472.08,
+              "endMs": 1294.59
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1294.59,
+              "endMs": 1364.64
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1364.64,
+              "endMs": 2028.59
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 2028.59,
+              "endMs": 2319.02
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 472.08,
+              "endMs": 1496.3
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1364.64,
+              "endMs": 2333.51
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:30.099Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 378.64,
+            "llm_ttft_ms": 436.24,
+            "llm_first_sentence_ms": 730.56,
+            "tts_ttfb_ms": 689.61,
+            "turn_ms": 1798.81,
+            "llm_total_ms": 740.06,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1798.81
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 378.64
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 378.64,
+              "endMs": 814.88
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 814.88,
+              "endMs": 1109.2
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1109.2,
+              "endMs": 1798.81
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 378.64,
+              "endMs": 1118.7
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1109.2,
+              "endMs": 2685.9
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:36.285Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 351.7,
+            "llm_ttft_ms": 711.71,
+            "llm_first_sentence_ms": 1086.29,
+            "tts_ttfb_ms": 583.61,
+            "turn_ms": 2021.6,
+            "llm_total_ms": 1261.34,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2021.6
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 351.7
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 351.7,
+              "endMs": 1063.41
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1063.41,
+              "endMs": 1437.99
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1437.99,
+              "endMs": 2021.6
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 351.7,
+              "endMs": 1613.04
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1437.99,
+              "endMs": 2667.56
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:42.453Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 353.78,
+            "llm_ttft_ms": 410.2,
+            "llm_first_sentence_ms": 448.84,
+            "tts_ttfb_ms": 690.55,
+            "turn_ms": 1493.16,
+            "llm_total_ms": 786.9,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1672.83
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 353.78
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 353.78,
+              "endMs": 763.97
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 763.97,
+              "endMs": 802.62
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 802.62,
+              "endMs": 1493.16
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1493.16,
+              "endMs": 1672.83
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 353.78,
+              "endMs": 1140.68
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 802.62,
+              "endMs": 1684.13
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:47.638Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 276.93,
+            "llm_ttft_ms": 678.79,
+            "llm_first_sentence_ms": 689.07,
+            "tts_ttfb_ms": 672.22,
+            "turn_ms": 1638.22,
+            "llm_total_ms": 795,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1638.22
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 276.93
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 276.93,
+              "endMs": 955.72
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 955.72,
+              "endMs": 966
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 966,
+              "endMs": 1638.22
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 276.93,
+              "endMs": 1071.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 966,
+              "endMs": 1997.29
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:53.136Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 625.15,
+            "llm_ttft_ms": 580.11,
+            "llm_first_sentence_ms": 667.91,
+            "tts_ttfb_ms": 650.14,
+            "turn_ms": 1943.2,
+            "llm_total_ms": 932.33,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2138.17
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 625.15
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 625.15,
+              "endMs": 1205.26
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1205.26,
+              "endMs": 1293.06
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1293.06,
+              "endMs": 1943.2
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1943.2,
+              "endMs": 2138.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 625.15,
+              "endMs": 1557.48
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1293.06,
+              "endMs": 2138.83
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:22:58.776Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 263.38,
+            "llm_ttft_ms": 437.21,
+            "llm_first_sentence_ms": 583.56,
+            "tts_ttfb_ms": 683.01,
+            "turn_ms": 1529.94,
+            "llm_total_ms": 713.57,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1529.94
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 263.38
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 263.38,
+              "endMs": 700.59
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 700.59,
+              "endMs": 846.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 846.93,
+              "endMs": 1529.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 263.38,
+              "endMs": 976.95
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 846.93,
+              "endMs": 2016.16
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:04.293Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 263.53,
+            "llm_ttft_ms": 468.13,
+            "llm_first_sentence_ms": 668.49,
+            "tts_ttfb_ms": 672.96,
+            "turn_ms": 1604.98,
+            "llm_total_ms": 783.24,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1604.98
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 263.53
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 263.53,
+              "endMs": 731.66
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 731.66,
+              "endMs": 932.02
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 932.02,
+              "endMs": 1604.98
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 263.53,
+              "endMs": 1046.77
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 932.02,
+              "endMs": 1899.54
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:09.693Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 319.07,
+            "llm_ttft_ms": 449.44,
+            "llm_first_sentence_ms": 464.38,
+            "tts_ttfb_ms": 557.85,
+            "turn_ms": 1341.3,
+            "llm_total_ms": 695.59,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1341.3
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 319.07
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 319.07,
+              "endMs": 768.51
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 768.51,
+              "endMs": 783.45
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 783.45,
+              "endMs": 1341.3
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 319.07,
+              "endMs": 1014.66
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 783.45,
+              "endMs": 1530.57
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:14.726Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 252.02,
+            "llm_ttft_ms": 424.54,
+            "llm_first_sentence_ms": 470.1,
+            "tts_ttfb_ms": 737.66,
+            "turn_ms": 1459.78,
+            "llm_total_ms": 712.71,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1639.73
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 252.02
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 252.02,
+              "endMs": 676.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 676.55,
+              "endMs": 722.12
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 722.12,
+              "endMs": 1459.78
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1459.78,
+              "endMs": 1639.73
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 252.02,
+              "endMs": 964.73
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 722.12,
+              "endMs": 1642.79
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:19.869Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 268.14,
+            "llm_ttft_ms": 445.77,
+            "llm_first_sentence_ms": 809.59,
+            "tts_ttfb_ms": 869.12,
+            "turn_ms": 1946.86,
+            "llm_total_ms": 821.74,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2421.9
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 268.14
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 268.14,
+              "endMs": 713.92
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 713.92,
+              "endMs": 1077.74
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1077.74,
+              "endMs": 1946.86
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1946.86,
+              "endMs": 2421.9
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 268.14,
+              "endMs": 1089.89
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1077.74,
+              "endMs": 2730.89
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:26.101Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 386.3,
+            "llm_ttft_ms": 463.34,
+            "llm_first_sentence_ms": 957.74,
+            "tts_ttfb_ms": 649.29,
+            "turn_ms": 1993.32,
+            "llm_total_ms": 1310.03,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1993.32
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 386.3
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 386.3,
+              "endMs": 849.63
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 849.63,
+              "endMs": 1344.03
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1344.03,
+              "endMs": 1993.32
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 386.3,
+              "endMs": 1696.33
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1344.03,
+              "endMs": 2651.1
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:32.253Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 380.23,
+            "llm_ttft_ms": 518.68,
+            "llm_first_sentence_ms": 560.79,
+            "tts_ttfb_ms": 660.5,
+            "turn_ms": 1601.52,
+            "llm_total_ms": 768.29,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1601.52
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 380.23
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 380.23,
+              "endMs": 898.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 898.91,
+              "endMs": 941.02
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 941.02,
+              "endMs": 1601.52
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 380.23,
+              "endMs": 1148.52
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 941.02,
+              "endMs": 1784.06
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:37.537Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 543.11,
+            "llm_ttft_ms": 586.36,
+            "llm_first_sentence_ms": 912.4,
+            "tts_ttfb_ms": 597.03,
+            "turn_ms": 2052.55,
+            "llm_total_ms": 921.25,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2052.55
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 543.11
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 543.11,
+              "endMs": 1129.47
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1129.47,
+              "endMs": 1455.52
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1455.52,
+              "endMs": 2052.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 543.11,
+              "endMs": 1464.37
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1455.52,
+              "endMs": 2977.15
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:44.015Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 376.99,
+            "llm_ttft_ms": 450.6,
+            "llm_first_sentence_ms": 803.92,
+            "tts_ttfb_ms": 661.45,
+            "turn_ms": 1842.36,
+            "llm_total_ms": 816.18,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1842.36
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 376.99
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 376.99,
+              "endMs": 827.59
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 827.59,
+              "endMs": 1180.91
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1180.91,
+              "endMs": 1842.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 376.99,
+              "endMs": 1193.16
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1180.91,
+              "endMs": 2928.75
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:50.445Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 382.81,
+            "llm_ttft_ms": 405.44,
+            "llm_first_sentence_ms": 505.15,
+            "tts_ttfb_ms": 786.14,
+            "turn_ms": 1674.11,
+            "llm_total_ms": 597.97,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1674.11
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 382.81
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 382.81,
+              "endMs": 788.25
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 788.25,
+              "endMs": 887.96
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 887.96,
+              "endMs": 1674.11
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 382.81,
+              "endMs": 980.78
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 887.96,
+              "endMs": 1853.59
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:23:55.799Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 316.11,
+            "llm_ttft_ms": 440.86,
+            "llm_first_sentence_ms": 673.07,
+            "tts_ttfb_ms": 665.42,
+            "turn_ms": 1654.6,
+            "llm_total_ms": 861.85,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1942.68
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 316.11
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 316.11,
+              "endMs": 756.96
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 756.96,
+              "endMs": 989.18
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 989.18,
+              "endMs": 1654.6
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1654.6,
+              "endMs": 1942.68
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 316.11,
+              "endMs": 1177.95
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 989.18,
+              "endMs": 2378.76
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:01.679Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 260.65,
+            "llm_ttft_ms": 435.31,
+            "llm_first_sentence_ms": 698.05,
+            "tts_ttfb_ms": 674.98,
+            "turn_ms": 1633.69,
+            "llm_total_ms": 710.6,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1633.69
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 260.65
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 260.65,
+              "endMs": 695.97
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 695.97,
+              "endMs": 958.71
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 958.71,
+              "endMs": 1633.69
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 260.65,
+              "endMs": 971.26
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 958.71,
+              "endMs": 2457.22
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:07.637Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 275.79,
+            "llm_ttft_ms": 395.95,
+            "llm_first_sentence_ms": 592.29,
+            "tts_ttfb_ms": 701.09,
+            "turn_ms": 1569.17,
+            "llm_total_ms": 700.04,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1569.17
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 275.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 275.79,
+              "endMs": 671.75
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 671.75,
+              "endMs": 868.08
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 868.08,
+              "endMs": 1569.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 275.79,
+              "endMs": 975.83
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 868.08,
+              "endMs": 2252.04
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:13.391Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 353.79,
+            "llm_ttft_ms": 509.43,
+            "llm_first_sentence_ms": 810.36,
+            "tts_ttfb_ms": 567.99,
+            "turn_ms": 1732.15,
+            "llm_total_ms": 823.52,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1732.15
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 353.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 353.79,
+              "endMs": 863.23
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 863.23,
+              "endMs": 1164.15
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1164.15,
+              "endMs": 1732.15
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 353.79,
+              "endMs": 1177.31
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1164.15,
+              "endMs": 2560.01
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "stt_ms": {
+          "n": 20,
+          "min": 252.02,
+          "p50": 352.74,
+          "p90": 479.18,
+          "p95": 547.21,
+          "p99": 609.56,
+          "max": 625.15,
+          "mean": 355.01,
+          "stdev": 98.54
+        },
+        "llm_ttft_ms": {
+          "n": 20,
+          "min": 395.95,
+          "p50": 450.02,
+          "p90": 682.08,
+          "p95": 717.25,
+          "p99": 801.46,
+          "max": 822.51,
+          "mean": 503.53,
+          "stdev": 115.71
+        },
+        "llm_first_sentence_ms": {
+          "n": 20,
+          "min": 448.84,
+          "p50": 681.07,
+          "p90": 916.93,
+          "p95": 964.17,
+          "p99": 1061.87,
+          "max": 1086.29,
+          "mean": 701.26,
+          "stdev": 176.3
+        },
+        "tts_ttfb_ms": {
+          "n": 20,
+          "min": 557.85,
+          "p50": 668.82,
+          "p90": 742.51,
+          "p95": 790.29,
+          "p99": 853.35,
+          "max": 869.12,
+          "mean": 671.73,
+          "stdev": 71.25
+        },
+        "turn_ms": {
+          "n": 20,
+          "min": 1341.3,
+          "p50": 1664.36,
+          "p90": 2022.3,
+          "p95": 2029.79,
+          "p99": 2048,
+          "max": 2052.55,
+          "mean": 1728,
+          "stdev": 213.01
+        },
+        "llm_total_ms": {
+          "n": 20,
+          "min": 597.97,
+          "p50": 790.95,
+          "p90": 1047.93,
+          "p95": 1263.77,
+          "p99": 1300.78,
+          "max": 1310.03,
+          "mean": 838.82,
+          "stdev": 180.68
+        },
+        "audio_ms": {
+          "n": 20,
+          "min": 6501.63,
+          "p50": 6501.63,
+          "p90": 6501.63,
+          "p95": 6501.63,
+          "p99": 6501.63,
+          "max": 6501.63,
+          "mean": 6501.63,
+          "stdev": 0
+        },
+        "transcript_words": {
+          "n": 20,
+          "min": 20,
+          "p50": 20,
+          "p90": 20,
+          "p95": 20,
+          "p99": 20,
+          "max": 20,
+          "mean": 20,
+          "stdev": 0
+        },
+        "turn_audible_ms": {
+          "n": 20,
+          "min": 1341.3,
+          "p50": 1703.13,
+          "p90": 2156.26,
+          "p95": 2324.16,
+          "p99": 2402.35,
+          "max": 2421.9,
+          "mean": 1808.4,
+          "stdev": 278.31
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-4o-mini-transcribe+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "config": {
+        "id": "openai-gpt-4o-mini-transcribe+groq-gpt-oss-20b+openai-gpt-4o-mini-tts",
+        "kind": "turn",
+        "input": "booking-question",
+        "audio": "../../packages/inspector/fixtures/booking-question.wav",
+        "language": "en",
+        "stt": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-transcribe"
+        },
+        "llm": {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "options": {
+            "reasoning_effort": "low"
+          }
+        },
+        "tts": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-tts",
+          "voice": "alloy"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106,
+        "audio": {
+          "source": "file",
+          "ms": 6501.63,
+          "sampleRate": 16000,
+          "sha256": "6aae6bc8cfdeb0fd3cce93f924700ce18d19ef72e167abe1c3042c8466ed112d"
+        }
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.groq.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:24:15.952Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 378.21,
+            "llm_ttft_ms": 86.2,
+            "llm_first_sentence_ms": 86.37,
+            "tts_ttfb_ms": 395.92,
+            "turn_ms": 860.49,
+            "llm_total_ms": 120.89,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 860.49
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 378.21
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 378.21,
+              "endMs": 464.41
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 464.41,
+              "endMs": 464.58
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 464.58,
+              "endMs": 860.49
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 378.21,
+              "endMs": 499.1
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 464.58,
+              "endMs": 968.72
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:24:20.424Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 443.05,
+            "llm_ttft_ms": 345.73,
+            "llm_first_sentence_ms": 345.79,
+            "tts_ttfb_ms": 1099.21,
+            "turn_ms": 1888.06,
+            "llm_total_ms": 382.54,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1888.06
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 443.05
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 443.05,
+              "endMs": 788.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 788.79,
+              "endMs": 788.84
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 788.84,
+              "endMs": 1888.06
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 443.05,
+              "endMs": 825.59
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 788.84,
+              "endMs": 2350.51
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:26.276Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 409.21,
+            "llm_ttft_ms": 242.83,
+            "llm_first_sentence_ms": 249.49,
+            "tts_ttfb_ms": 752.73,
+            "turn_ms": 1411.43,
+            "llm_total_ms": 263.54,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1411.43
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 409.21
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 409.21,
+              "endMs": 652.04
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 652.04,
+              "endMs": 658.7
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 658.7,
+              "endMs": 1411.43
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 409.21,
+              "endMs": 672.76
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 658.7,
+              "endMs": 1861.58
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:31.639Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 621.48,
+            "llm_ttft_ms": 200.77,
+            "llm_first_sentence_ms": 201.25,
+            "tts_ttfb_ms": 679.22,
+            "turn_ms": 1501.95,
+            "llm_total_ms": 241.41,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1620.74
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 621.48
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 621.48,
+              "endMs": 822.25
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 822.25,
+              "endMs": 822.73
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 822.73,
+              "endMs": 1501.95
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1501.95,
+              "endMs": 1620.74
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 621.48,
+              "endMs": 862.89
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 822.73,
+              "endMs": 1623.46
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:36.763Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 384.76,
+            "llm_ttft_ms": 211.41,
+            "llm_first_sentence_ms": 218.43,
+            "tts_ttfb_ms": 612.63,
+            "turn_ms": 1215.82,
+            "llm_total_ms": 233.86,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1463.15
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 384.76
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 384.76,
+              "endMs": 596.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 596.17,
+              "endMs": 603.19
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 603.19,
+              "endMs": 1215.82
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1215.82,
+              "endMs": 1463.15
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 384.76,
+              "endMs": 618.61
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 603.19,
+              "endMs": 1472.57
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:41.737Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 495.47,
+            "llm_ttft_ms": 291.44,
+            "llm_first_sentence_ms": 298.63,
+            "tts_ttfb_ms": 626.81,
+            "turn_ms": 1420.9,
+            "llm_total_ms": 314.73,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1420.94
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 495.47
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 495.47,
+              "endMs": 786.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 786.91,
+              "endMs": 794.09
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 794.09,
+              "endMs": 1420.9
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1420.9,
+              "endMs": 1420.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 495.47,
+              "endMs": 810.2
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 794.09,
+              "endMs": 1713.29
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:46.950Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 408.94,
+            "llm_ttft_ms": 314.98,
+            "llm_first_sentence_ms": 325.25,
+            "tts_ttfb_ms": 548.09,
+            "turn_ms": 1282.28,
+            "llm_total_ms": 347.35,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1282.28
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 408.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 408.94,
+              "endMs": 723.92
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 723.92,
+              "endMs": 734.19
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 734.19,
+              "endMs": 1282.28
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 408.94,
+              "endMs": 756.28
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 734.19,
+              "endMs": 1691.82
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:52.143Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 397.14,
+            "llm_ttft_ms": 352.39,
+            "llm_first_sentence_ms": 355.74,
+            "tts_ttfb_ms": 708.83,
+            "turn_ms": 1461.71,
+            "llm_total_ms": 384.52,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1461.71
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 397.14
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 397.14,
+              "endMs": 749.53
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 749.53,
+              "endMs": 752.87
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 752.87,
+              "endMs": 1461.71
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 397.14,
+              "endMs": 781.66
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 752.87,
+              "endMs": 1579.43
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:24:57.223Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 419.35,
+            "llm_ttft_ms": 260.54,
+            "llm_first_sentence_ms": 261.94,
+            "tts_ttfb_ms": 664.99,
+            "turn_ms": 1346.28,
+            "llm_total_ms": 289.83,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1463.94
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 419.35
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 419.35,
+              "endMs": 679.89
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 679.89,
+              "endMs": 681.29
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 681.29,
+              "endMs": 1346.28
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1346.28,
+              "endMs": 1463.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 419.35,
+              "endMs": 709.18
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 681.29,
+              "endMs": 1468.04
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:02.191Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 373.53,
+            "llm_ttft_ms": 205.22,
+            "llm_first_sentence_ms": 212.44,
+            "tts_ttfb_ms": 732.82,
+            "turn_ms": 1318.79,
+            "llm_total_ms": 228.02,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1318.79
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 373.53
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 373.53,
+              "endMs": 578.75
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 578.75,
+              "endMs": 585.97
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 585.97,
+              "endMs": 1318.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 373.53,
+              "endMs": 601.55
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 585.97,
+              "endMs": 1623.51
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:07.315Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 455.7,
+            "llm_ttft_ms": 199.49,
+            "llm_first_sentence_ms": 225.73,
+            "tts_ttfb_ms": 274.57,
+            "turn_ms": 955.99,
+            "llm_total_ms": 227.76,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1273
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 455.7
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 455.7,
+              "endMs": 655.19
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 655.19,
+              "endMs": 681.42
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 681.42,
+              "endMs": 955.99
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 955.99,
+              "endMs": 1273
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 455.7,
+              "endMs": 683.46
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 681.42,
+              "endMs": 1776.63
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:12.593Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 392.85,
+            "llm_ttft_ms": 271.63,
+            "llm_first_sentence_ms": 271.77,
+            "tts_ttfb_ms": 442.68,
+            "turn_ms": 1107.31,
+            "llm_total_ms": 273.75,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1290.09
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 392.85
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 392.85,
+              "endMs": 664.49
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 664.49,
+              "endMs": 664.62
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 664.62,
+              "endMs": 1107.31
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1107.31,
+              "endMs": 1290.09
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 392.85,
+              "endMs": 666.6
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 664.62,
+              "endMs": 1299.88
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:17.396Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 392.68,
+            "llm_ttft_ms": 149.43,
+            "llm_first_sentence_ms": 158.76,
+            "tts_ttfb_ms": 714.48,
+            "turn_ms": 1265.91,
+            "llm_total_ms": 170.81,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1265.91
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 392.68
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 392.68,
+              "endMs": 542.11
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 542.11,
+              "endMs": 551.44
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 551.44,
+              "endMs": 1265.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 392.68,
+              "endMs": 563.49
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 551.44,
+              "endMs": 1588.59
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:22.486Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 450.55,
+            "llm_ttft_ms": 421.52,
+            "llm_first_sentence_ms": 442.38,
+            "tts_ttfb_ms": 300.42,
+            "turn_ms": 1193.35,
+            "llm_total_ms": 442.37,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1193.35
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 450.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 450.55,
+              "endMs": 872.07
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 872.07,
+              "endMs": 892.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 892.93,
+              "endMs": 1193.35
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 450.55,
+              "endMs": 892.92
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 892.93,
+              "endMs": 2004.18
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:27.991Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 336.22,
+            "llm_ttft_ms": 242.46,
+            "llm_first_sentence_ms": 244.07,
+            "tts_ttfb_ms": 767.94,
+            "turn_ms": 1348.23,
+            "llm_total_ms": 270.36,
+            "audio_ms": 6501.63,
+            "transcript_words": 20
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 336.22
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 336.22,
+              "endMs": 578.68
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 578.68,
+              "endMs": 580.29
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 580.29,
+              "endMs": 1348.23
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 336.22,
+              "endMs": 606.58
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 580.29,
+              "endMs": 1668.97
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:33.161Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 537.73,
+            "llm_ttft_ms": 344.5,
+            "llm_first_sentence_ms": 347.54,
+            "tts_ttfb_ms": 627.77,
+            "turn_ms": 1513.05,
+            "llm_total_ms": 380.6,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1773.09
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 537.73
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 537.73,
+              "endMs": 882.23
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 882.23,
+              "endMs": 885.28
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 885.28,
+              "endMs": 1513.05
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1513.05,
+              "endMs": 1773.09
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 537.73,
+              "endMs": 918.34
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 885.28,
+              "endMs": 1784.24
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:38.445Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 516.36,
+            "llm_ttft_ms": 211.19,
+            "llm_first_sentence_ms": 214.04,
+            "tts_ttfb_ms": 508.87,
+            "turn_ms": 1239.26,
+            "llm_total_ms": 242.47,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1321.91
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 516.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 516.36,
+              "endMs": 727.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 727.55,
+              "endMs": 730.4
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 730.4,
+              "endMs": 1239.26
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1239.26,
+              "endMs": 1321.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 516.36,
+              "endMs": 758.83
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 730.4,
+              "endMs": 1326.17
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:43.272Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 452.78,
+            "llm_ttft_ms": 253.05,
+            "llm_first_sentence_ms": 259.03,
+            "tts_ttfb_ms": 831.27,
+            "turn_ms": 1543.08,
+            "llm_total_ms": 288.99,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1543.08
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 452.78
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 452.78,
+              "endMs": 705.83
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 705.83,
+              "endMs": 711.82
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 711.82,
+              "endMs": 1543.08
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 452.78,
+              "endMs": 741.77
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 711.82,
+              "endMs": 1629.95
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:48.402Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 364.77,
+            "llm_ttft_ms": 340.99,
+            "llm_first_sentence_ms": 345.52,
+            "tts_ttfb_ms": 736.42,
+            "turn_ms": 1446.72,
+            "llm_total_ms": 371.2,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1640.18
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 364.77
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 364.77,
+              "endMs": 705.76
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 705.76,
+              "endMs": 710.29
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 710.29,
+              "endMs": 1446.72
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1446.72,
+              "endMs": 1640.18
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 364.77,
+              "endMs": 735.97
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 710.29,
+              "endMs": 1674.1
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:53.577Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 439.84,
+            "llm_ttft_ms": 337.79,
+            "llm_first_sentence_ms": 339.43,
+            "tts_ttfb_ms": 363.08,
+            "turn_ms": 1142.34,
+            "llm_total_ms": 378.05,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1142.34
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 439.84
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 439.84,
+              "endMs": 777.63
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 777.63,
+              "endMs": 779.26
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 779.26,
+              "endMs": 1142.34
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 439.84,
+              "endMs": 817.88
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 779.26,
+              "endMs": 1209.8
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:25:58.290Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 511,
+            "llm_ttft_ms": 275.98,
+            "llm_first_sentence_ms": 288.37,
+            "tts_ttfb_ms": 596.14,
+            "turn_ms": 1395.51,
+            "llm_total_ms": 328.21,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1735.94
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 511
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 511,
+              "endMs": 786.98
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 786.98,
+              "endMs": 799.37
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 799.37,
+              "endMs": 1395.51
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1395.51,
+              "endMs": 1735.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 511,
+              "endMs": 839.21
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 799.37,
+              "endMs": 1745.84
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:03.538Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 462.73,
+            "llm_ttft_ms": 210.95,
+            "llm_first_sentence_ms": 213.25,
+            "tts_ttfb_ms": 571.89,
+            "turn_ms": 1247.87,
+            "llm_total_ms": 249.13,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1247.87
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 462.73
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 462.73,
+              "endMs": 673.69
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 673.69,
+              "endMs": 675.98
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 675.98,
+              "endMs": 1247.87
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 462.73,
+              "endMs": 711.87
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 675.98,
+              "endMs": 1354.58
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "stt_ms": {
+          "n": 20,
+          "min": 336.22,
+          "p50": 429.6,
+          "p90": 518.5,
+          "p95": 541.92,
+          "p99": 605.57,
+          "max": 621.48,
+          "mean": 441.15,
+          "stdev": 68.82
+        },
+        "llm_ttft_ms": {
+          "n": 20,
+          "min": 149.43,
+          "p50": 256.8,
+          "p90": 345.29,
+          "p95": 355.85,
+          "p99": 408.39,
+          "max": 421.52,
+          "mean": 266.93,
+          "stdev": 68.06
+        },
+        "llm_first_sentence_ms": {
+          "n": 20,
+          "min": 158.76,
+          "p50": 260.49,
+          "p90": 348.36,
+          "p95": 360.07,
+          "p99": 425.92,
+          "max": 442.38,
+          "mean": 273.65,
+          "stdev": 68.91
+        },
+        "tts_ttfb_ms": {
+          "n": 20,
+          "min": 274.57,
+          "p50": 627.29,
+          "p90": 754.25,
+          "p95": 771.11,
+          "p99": 819.24,
+          "max": 831.27,
+          "mean": 603.08,
+          "stdev": 156.7
+        },
+        "turn_ms": {
+          "n": 20,
+          "min": 955.99,
+          "p50": 1332.54,
+          "p90": 1503.06,
+          "p95": 1514.55,
+          "p99": 1537.37,
+          "max": 1543.08,
+          "mean": 1317.89,
+          "stdev": 151.17
+        },
+        "llm_total_ms": {
+          "n": 20,
+          "min": 170.81,
+          "p50": 281.37,
+          "p90": 380.99,
+          "p95": 387.41,
+          "p99": 431.38,
+          "max": 442.37,
+          "mean": 296.35,
+          "stdev": 69.58
+        },
+        "audio_ms": {
+          "n": 20,
+          "min": 6501.63,
+          "p50": 6501.63,
+          "p90": 6501.63,
+          "p95": 6501.63,
+          "p99": 6501.63,
+          "max": 6501.63,
+          "mean": 6501.63,
+          "stdev": 0
+        },
+        "transcript_words": {
+          "n": 20,
+          "min": 20,
+          "p50": 20,
+          "p90": 20,
+          "p95": 20,
+          "p99": 20,
+          "max": 20,
+          "mean": 20,
+          "stdev": 0
+        },
+        "turn_audible_ms": {
+          "n": 19,
+          "min": 1142.34,
+          "p50": 1411.43,
+          "p90": 1659.33,
+          "p95": 1739.66,
+          "p99": 1766.4,
+          "max": 1773.09,
+          "mean": 1414.2,
+          "stdev": 181.44
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-4o-mini-transcribe+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+      "kind": "turn",
+      "config": {
+        "id": "openai-gpt-4o-mini-transcribe+openai-gpt-4o-mini+openai-gpt-4o-mini-tts",
+        "kind": "turn",
+        "input": "booking-question",
+        "audio": "../../packages/inspector/fixtures/booking-question.wav",
+        "language": "en",
+        "stt": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-transcribe"
+        },
+        "llm": {
+          "provider": "openai",
+          "model": "gpt-4o-mini"
+        },
+        "tts": {
+          "provider": "openai",
+          "model": "gpt-4o-mini-tts",
+          "voice": "alloy"
+        }
+      },
+      "input": {
+        "id": "booking-question",
+        "chars": 106,
+        "audio": {
+          "source": "file",
+          "ms": 6501.63,
+          "sampleRate": 16000,
+          "sha256": "6aae6bc8cfdeb0fd3cce93f924700ce18d19ef72e167abe1c3042c8466ed112d"
+        }
+      },
+      "simulated": false,
+      "network": [
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        },
+        {
+          "host": "api.openai.com",
+          "connectMs": [],
+          "medianMs": null,
+          "error": "connection time not measured separately: this machine reaches the provider through a proxy, so a direct handshake would not reflect the real path"
+        }
+      ],
+      "samples": [
+        {
+          "index": -2,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:26:04.893Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 539.23,
+            "llm_ttft_ms": 491.82,
+            "llm_first_sentence_ms": 591.7,
+            "tts_ttfb_ms": 821.47,
+            "turn_ms": 1952.4,
+            "llm_total_ms": 830.16,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1952.4
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 539.23
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 539.23,
+              "endMs": 1031.05
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1031.05,
+              "endMs": 1130.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1130.93,
+              "endMs": 1952.4
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 539.23,
+              "endMs": 1369.39
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1130.93,
+              "endMs": 2122.73
+            }
+          ]
+        },
+        {
+          "index": -1,
+          "warmup": true,
+          "startedAt": "2026-12-13T20:26:10.517Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 504.43,
+            "llm_ttft_ms": 509.54,
+            "llm_first_sentence_ms": 856.48,
+            "tts_ttfb_ms": 495.74,
+            "turn_ms": 1856.65,
+            "llm_total_ms": 866.63,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1856.65
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 504.43
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 504.43,
+              "endMs": 1013.96
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1013.96,
+              "endMs": 1360.91
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1360.91,
+              "endMs": 1856.65
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 504.43,
+              "endMs": 1371.06
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1360.91,
+              "endMs": 2736.46
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:16.754Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 568.44,
+            "llm_ttft_ms": 499.08,
+            "llm_first_sentence_ms": 738.22,
+            "tts_ttfb_ms": 689.29,
+            "turn_ms": 1995.94,
+            "llm_total_ms": 751.69,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1995.94
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 568.44
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 568.44,
+              "endMs": 1067.52
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1067.52,
+              "endMs": 1306.66
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1306.66,
+              "endMs": 1995.94
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 568.44,
+              "endMs": 1320.12
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1306.66,
+              "endMs": 2795.71
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:23.052Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 528.46,
+            "llm_ttft_ms": 411.91,
+            "llm_first_sentence_ms": 828.25,
+            "tts_ttfb_ms": 646.47,
+            "turn_ms": 2003.17,
+            "llm_total_ms": 839.33,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2003.17
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 528.46
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 528.46,
+              "endMs": 940.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 940.36,
+              "endMs": 1356.71
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1356.71,
+              "endMs": 2003.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 528.46,
+              "endMs": 1367.79
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1356.71,
+              "endMs": 2847.61
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:29.401Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 373.89,
+            "llm_ttft_ms": 429.93,
+            "llm_first_sentence_ms": 506.93,
+            "tts_ttfb_ms": 759.24,
+            "turn_ms": 1640.05,
+            "llm_total_ms": 678.52,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1875.54
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 373.89
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 373.89,
+              "endMs": 803.81
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 803.81,
+              "endMs": 880.81
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 880.81,
+              "endMs": 1640.05
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1640.05,
+              "endMs": 1875.54
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 373.89,
+              "endMs": 1052.4
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 880.81,
+              "endMs": 1944.68
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:34.847Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 453.53,
+            "llm_ttft_ms": 479,
+            "llm_first_sentence_ms": 755.99,
+            "tts_ttfb_ms": 686.61,
+            "turn_ms": 1896.13,
+            "llm_total_ms": 946.56,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2255.17
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 453.53
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 453.53,
+              "endMs": 932.53
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 932.53,
+              "endMs": 1209.52
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1209.52,
+              "endMs": 1896.13
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1896.13,
+              "endMs": 2255.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 453.53,
+              "endMs": 1400.09
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1209.52,
+              "endMs": 2735.05
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:41.082Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 421.31,
+            "llm_ttft_ms": 444.52,
+            "llm_first_sentence_ms": 667.9,
+            "tts_ttfb_ms": 656.16,
+            "turn_ms": 1745.36,
+            "llm_total_ms": 678.43,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1745.36
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 421.31
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 421.31,
+              "endMs": 865.83
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 865.83,
+              "endMs": 1089.21
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1089.21,
+              "endMs": 1745.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 421.31,
+              "endMs": 1099.73
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1089.21,
+              "endMs": 2568.78
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:47.154Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 360.83,
+            "llm_ttft_ms": 492.3,
+            "llm_first_sentence_ms": 603.99,
+            "tts_ttfb_ms": 690.58,
+            "turn_ms": 1655.4,
+            "llm_total_ms": 847.95,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1655.4
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 360.83
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 360.83,
+              "endMs": 853.13
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 853.13,
+              "endMs": 964.82
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 964.82,
+              "endMs": 1655.4
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 360.83,
+              "endMs": 1208.78
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 964.82,
+              "endMs": 1738.19
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:52.392Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 457.56,
+            "llm_ttft_ms": 471.8,
+            "llm_first_sentence_ms": 661.05,
+            "tts_ttfb_ms": 730.15,
+            "turn_ms": 1848.76,
+            "llm_total_ms": 748.04,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1848.76
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 457.56
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 457.56,
+              "endMs": 929.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 929.36,
+              "endMs": 1118.61
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1118.61,
+              "endMs": 1848.76
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 457.56,
+              "endMs": 1205.6
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1118.61,
+              "endMs": 2485.8
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:26:58.378Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 374.65,
+            "llm_ttft_ms": 506.36,
+            "llm_first_sentence_ms": 591.04,
+            "tts_ttfb_ms": 704.37,
+            "turn_ms": 1670.07,
+            "llm_total_ms": 778.75,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1670.07
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 374.65
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 374.65,
+              "endMs": 881.02
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 881.02,
+              "endMs": 965.7
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 965.7,
+              "endMs": 1670.07
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 374.65,
+              "endMs": 1153.4
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 965.7,
+              "endMs": 2133.72
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:04.012Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 432.37,
+            "llm_ttft_ms": 394.52,
+            "llm_first_sentence_ms": 644.8,
+            "tts_ttfb_ms": 763.45,
+            "turn_ms": 1840.62,
+            "llm_total_ms": 655.31,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1840.62
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 432.37
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 432.37,
+              "endMs": 826.89
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 826.89,
+              "endMs": 1077.17
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1077.17,
+              "endMs": 1840.62
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 432.37,
+              "endMs": 1087.69
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1077.17,
+              "endMs": 3014.18
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:10.528Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 378.91,
+            "llm_ttft_ms": 403.98,
+            "llm_first_sentence_ms": 778.34,
+            "tts_ttfb_ms": 640.79,
+            "turn_ms": 1798.04,
+            "llm_total_ms": 789.73,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1798.04
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 378.91
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 378.91,
+              "endMs": 782.89
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 782.89,
+              "endMs": 1157.25
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1157.25,
+              "endMs": 1798.04
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 378.91,
+              "endMs": 1168.65
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1157.25,
+              "endMs": 2741.41
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:16.771Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 409.3,
+            "llm_ttft_ms": 383.05,
+            "llm_first_sentence_ms": 629.76,
+            "tts_ttfb_ms": 534.11,
+            "turn_ms": 1573.17,
+            "llm_total_ms": 630.59,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1573.17
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 409.3
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 409.3,
+              "endMs": 792.34
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 792.34,
+              "endMs": 1039.06
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1039.06,
+              "endMs": 1573.17
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 409.3,
+              "endMs": 1039.89
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1039.06,
+              "endMs": 2427.89
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:22.699Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 385.99,
+            "llm_ttft_ms": 429.75,
+            "llm_first_sentence_ms": 749.46,
+            "tts_ttfb_ms": 676.41,
+            "turn_ms": 1811.86,
+            "llm_total_ms": 761.05,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1811.86
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 385.99
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 385.99,
+              "endMs": 815.74
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 815.74,
+              "endMs": 1135.44
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1135.44,
+              "endMs": 1811.86
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 385.99,
+              "endMs": 1147.04
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1135.44,
+              "endMs": 2702.82
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:28.904Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 422.19,
+            "llm_ttft_ms": 553.74,
+            "llm_first_sentence_ms": 737.5,
+            "tts_ttfb_ms": 667.73,
+            "turn_ms": 1827.42,
+            "llm_total_ms": 900.13,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1827.42
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 422.19
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 422.19,
+              "endMs": 975.92
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 975.92,
+              "endMs": 1159.69
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1159.69,
+              "endMs": 1827.42
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 422.19,
+              "endMs": 1322.32
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1159.69,
+              "endMs": 2466.84
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:34.872Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 375.52,
+            "llm_ttft_ms": 511.82,
+            "llm_first_sentence_ms": 819.09,
+            "tts_ttfb_ms": 624.74,
+            "turn_ms": 1819.35,
+            "llm_total_ms": 831.09,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1819.35
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 375.52
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 375.52,
+              "endMs": 887.35
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 887.35,
+              "endMs": 1194.61
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1194.61,
+              "endMs": 1819.35
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 375.52,
+              "endMs": 1206.61
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1194.61,
+              "endMs": 2691.44
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:41.064Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 598.73,
+            "llm_ttft_ms": 469.82,
+            "llm_first_sentence_ms": 575.66,
+            "tts_ttfb_ms": 663.94,
+            "turn_ms": 1838.32,
+            "llm_total_ms": 912.73,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1838.32
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 598.73
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 598.73,
+              "endMs": 1068.55
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1068.55,
+              "endMs": 1174.39
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1174.39,
+              "endMs": 1838.32
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 598.73,
+              "endMs": 1511.46
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1174.39,
+              "endMs": 2079.81
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:46.645Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 434.48,
+            "llm_ttft_ms": 416.24,
+            "llm_first_sentence_ms": 698.17,
+            "tts_ttfb_ms": 555.06,
+            "turn_ms": 1687.7,
+            "llm_total_ms": 707.96,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1687.7
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 434.48
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 434.48,
+              "endMs": 850.71
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 850.71,
+              "endMs": 1132.65
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1132.65,
+              "endMs": 1687.7
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 434.48,
+              "endMs": 1142.43
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1132.65,
+              "endMs": 2525.39
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:52.672Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 467.62,
+            "llm_ttft_ms": 423.47,
+            "llm_first_sentence_ms": 469.43,
+            "tts_ttfb_ms": 669.18,
+            "turn_ms": 1606.23,
+            "llm_total_ms": 664.1,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1711.79
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 467.62
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 467.62,
+              "endMs": 891.09
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 891.09,
+              "endMs": 937.05
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 937.05,
+              "endMs": 1606.23
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1606.23,
+              "endMs": 1711.79
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 467.62,
+              "endMs": 1131.72
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 937.05,
+              "endMs": 1720.34
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:27:57.893Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 457.93,
+            "llm_ttft_ms": 668.26,
+            "llm_first_sentence_ms": 980.56,
+            "tts_ttfb_ms": 823.18,
+            "turn_ms": 2261.67,
+            "llm_total_ms": 989.86,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2261.67
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 457.93
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 457.93,
+              "endMs": 1126.19
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 1126.19,
+              "endMs": 1438.49
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1438.49,
+              "endMs": 2261.67
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 457.93,
+              "endMs": 1447.79
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1438.49,
+              "endMs": 3220.53
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:28:04.615Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 417.6,
+            "llm_ttft_ms": 471.66,
+            "llm_first_sentence_ms": 602.33,
+            "tts_ttfb_ms": 694.94,
+            "turn_ms": 1714.87,
+            "llm_total_ms": 859.19,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 1714.87
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 417.6
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 417.6,
+              "endMs": 889.26
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 889.26,
+              "endMs": 1019.93
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1019.93,
+              "endMs": 1714.87
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 417.6,
+              "endMs": 1276.79
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1019.93,
+              "endMs": 2041.76
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "warmup": false,
+          "startedAt": "2026-12-13T20:28:10.158Z",
+          "ok": true,
+          "metrics": {
+            "stt_ms": 466.36,
+            "llm_ttft_ms": 427.6,
+            "llm_first_sentence_ms": 652.16,
+            "tts_ttfb_ms": 676.93,
+            "turn_ms": 1795.45,
+            "llm_total_ms": 661.04,
+            "audio_ms": 6501.63,
+            "transcript_words": 20,
+            "turn_audible_ms": 2047.04
+          },
+          "spans": [
+            {
+              "stage": "stt",
+              "label": "Speech to text",
+              "startMs": 0,
+              "endMs": 466.36
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first token",
+              "startMs": 466.36,
+              "endMs": 893.96
+            },
+            {
+              "stage": "llm",
+              "label": "LLM to first sentence",
+              "startMs": 893.96,
+              "endMs": 1118.52
+            },
+            {
+              "stage": "tts",
+              "label": "TTS to first audio byte",
+              "startMs": 1118.52,
+              "endMs": 1795.45
+            },
+            {
+              "stage": "tts",
+              "label": "Leading silence",
+              "startMs": 1795.45,
+              "endMs": 2047.04
+            },
+            {
+              "stage": "llm",
+              "label": "LLM stream (continues)",
+              "startMs": 466.36,
+              "endMs": 1127.39
+            },
+            {
+              "stage": "tts",
+              "label": "TTS stream",
+              "startMs": 1118.52,
+              "endMs": 2350.2
+            }
+          ]
+        }
+      ],
+      "attempted": 20,
+      "succeeded": 20,
+      "successRate": 1,
+      "errors": {},
+      "summary": {
+        "stt_ms": {
+          "n": 20,
+          "min": 360.83,
+          "p50": 427.28,
+          "p90": 532.46,
+          "p95": 569.95,
+          "p99": 592.97,
+          "max": 598.73,
+          "mean": 439.28,
+          "stdev": 64.76
+        },
+        "llm_ttft_ms": {
+          "n": 20,
+          "min": 383.05,
+          "p50": 457.17,
+          "p90": 516.01,
+          "p95": 559.47,
+          "p99": 646.5,
+          "max": 668.26,
+          "mean": 464.44,
+          "stdev": 65.66
+        },
+        "llm_first_sentence_ms": {
+          "n": 20,
+          "min": 469.43,
+          "p50": 664.47,
+          "p90": 820.01,
+          "p95": 835.87,
+          "p99": 951.62,
+          "max": 980.56,
+          "mean": 684.53,
+          "stdev": 118.87
+        },
+        "tts_ttfb_ms": {
+          "n": 20,
+          "min": 534.11,
+          "p50": 676.67,
+          "p90": 759.66,
+          "p95": 766.44,
+          "p99": 811.83,
+          "max": 823.18,
+          "mean": 677.67,
+          "stdev": 65.27
+        },
+        "turn_ms": {
+          "n": 20,
+          "min": 1573.17,
+          "p50": 1804.95,
+          "p90": 1996.66,
+          "p95": 2016.1,
+          "p99": 2212.55,
+          "max": 2261.67,
+          "mean": 1801.48,
+          "stdev": 159.61
+        },
+        "llm_total_ms": {
+          "n": 20,
+          "min": 630.59,
+          "p50": 769.9,
+          "p90": 916.11,
+          "p95": 948.73,
+          "p99": 981.63,
+          "max": 989.86,
+          "mean": 781.6,
+          "stdev": 106.21
+        },
+        "audio_ms": {
+          "n": 20,
+          "min": 6501.63,
+          "p50": 6501.63,
+          "p90": 6501.63,
+          "p95": 6501.63,
+          "p99": 6501.63,
+          "max": 6501.63,
+          "mean": 6501.63,
+          "stdev": 0
+        },
+        "transcript_words": {
+          "n": 20,
+          "min": 20,
+          "p50": 20,
+          "p90": 20,
+          "p95": 20,
+          "p99": 20,
+          "max": 20,
+          "mean": 20,
+          "stdev": 0
+        },
+        "turn_audible_ms": {
+          "n": 20,
+          "min": 1573.17,
+          "p50": 1823.39,
+          "p90": 2067.85,
+          "p95": 2255.5,
+          "p99": 2260.44,
+          "max": 2261.67,
+          "mean": 1849.06,
+          "stdev": 184.28
+        }
+      }
+    }
+  ]
+}

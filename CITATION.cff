@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Sunspell or its results, please cite it as below."
+title: "Sunspell Voice Latency Inspector"
+abstract: "Open-source, provider-independent tool that measures the latency of voice AI stacks (speech to text, language model, text to speech and the full voice turn) on one clock, from a stated region, with reproducible run files."
+type: software
+authors:
+  - family-names: "Chakravorty"
+    given-names: "Shiuli"
+    email: "hello@sunspell.co"
+repository-code: "https://github.com/productdesignbae/sunspell"
+url: "https://sunspell.co"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-19"
+keywords:
+  - voice AI
+  - latency
+  - benchmark
+  - speech to text
+  - text to speech
+  - large language models

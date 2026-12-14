@@ -1,0 +1,35 @@
+{
+  "name": "Which voice speaks first? OpenAI voices",
+  "location": {
+    "label": "Sunspell cloud test machine (region not verified)"
+  },
+  "runs": 20,
+  "warmup": 2,
+  "intervalMs": 2500,
+  "suites": [
+    {
+      "id": "openai-gpt-4o-mini-tts",
+      "kind": "tts",
+      "input": "short-reply",
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "voice": "alloy"
+    },
+    {
+      "id": "openai-tts-1",
+      "kind": "tts",
+      "input": "short-reply",
+      "provider": "openai",
+      "model": "tts-1",
+      "voice": "alloy"
+    },
+    {
+      "id": "openai-tts-1-hd",
+      "kind": "tts",
+      "input": "short-reply",
+      "provider": "openai",
+      "model": "tts-1-hd",
+      "voice": "alloy"
+    }
+  ]
+}
