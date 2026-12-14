@@ -69,7 +69,8 @@ Some providers' terms restrict benchmarking or publishing comparisons. Check the
 
 ## Contact
 
-- General, press and partnerships: hello@sunspell.co
+- General and press: hello@sunspell.co
+- Partnerships and sponsored content: partners@sunspell.co
 - Security problems (privately, not in an issue): security@sunspell.co
 - Privacy: privacy@sunspell.co
 - Website: https://sunspell.co · Hugging Face: https://huggingface.co/spaces/askshiuli/sunspell
