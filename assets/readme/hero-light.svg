@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Sunspell Voice Latency Inspector. Real full voice turns measured 13 Dec 2026: fastest 1330 ms from the end of speech to the first audible reply.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#FFF0C2"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.6"><stop offset="0" stop-color="#FFDA6A" stop-opacity=".45"/><stop offset="1" stop-color="#FFDA6A" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#26241F} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6B675E}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 7s cubic-bezier(.2,.8,.2,1) infinite}
+.val{opacity:0;animation:fade 7s ease infinite}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleX(0)}22%{transform:scaleX(1)}88%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes fade{0%,15%{opacity:0}25%,88%{opacity:1}100%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bar,.val,.sun,.pulse{animation:none!important;opacity:1;transform:none}}
+</style>
+<rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="440" rx="28" fill="url(#glow)"/>
+<g transform="translate(56,56)"><g class="pulse"><path d="M0 0h1v1H0zM4 0h1v1H4zM8 0h1v1H8zM1 1h1v1H1zM7 1h1v1H7zM3 2h3v1H3zM2 3h1v1H2zM6 3h1v1H6zM0 4h1v1H0zM2 4h1v1H2zM6 4h1v1H6zM8 4h1v1H8zM2 5h1v1H2zM6 5h1v1H6zM3 6h3v1H3zM1 7h1v1H1zM7 7h1v1H7zM0 8h1v1H0zM4 8h1v1H4zM8 8h1v1H8z" fill="#26241F" transform="scale(5)"/></g></g>
+<text x="112" y="88" font-size="34" font-weight="700" letter-spacing="-0.5">sunspell.</text>
+<text x="56" y="176" font-size="15" font-weight="700" letter-spacing="2" fill="#6B675E" style="fill:#6B675E">VOICE LATENCY INSPECTOR · OPEN SOURCE</text>
+<text x="56" y="232" font-size="44" font-weight="800" letter-spacing="-1">Where does a voice</text>
+<text x="56" y="284" font-size="44" font-weight="800" letter-spacing="-1">AI's response time go?</text>
+<text x="56" y="330" font-size="18" style="fill:#6B675E">Every stage on one clock. Your keys, your region.</text>
+<circle class="pulse" cx="64" cy="380" r="6" fill="#FFDA6A"/>
+<text x="80" y="386" font-size="15" style="fill:#6B675E">Real runs, 13 Dec 2026 · from end of speech to first audible reply</text>
+<text x="640" y="104" font-size="15" font-weight="700" letter-spacing="1.5" style="fill:#6B675E">FULL VOICE TURN · MEDIAN</text>
+<g class="row" style="animation-delay:0.30s">
+  <text x="640" y="140" class="m" font-size="13">whisper-large-v3-turbo → gpt-oss-20b → gpt-4o-mini-tts</text>
+  <rect x="640" y="150" width="500" height="14" rx="7" fill="#E6DFCC"/>
+  <rect class="bar" x="640" y="150" width="306.4" height="14" rx="7" fill="#FFDA6A" style="animation-delay:0.30s"/>
+  <text class="val" x="956.4" y="162" font-size="14" font-weight="700" fill="#26241F" style="animation-delay:1.40s">1330 ms</text>
+</g>
+<g class="row" style="animation-delay:0.55s">
+  <text x="640" y="202" class="m" font-size="13">gpt-4o-mini-transcribe → gpt-oss-20b → gpt-4o-mini-tts</text>
+  <rect x="640" y="212" width="500" height="14" rx="7" fill="#E6DFCC"/>
+  <rect class="bar" x="640" y="212" width="325.1" height="14" rx="7" fill="#6B675E" style="animation-delay:0.55s"/>
+  <text class="val" x="975.1" y="224" font-size="14" font-weight="700" fill="#26241F" style="animation-delay:1.65s">1411 ms</text>
+</g>
+<g class="row" style="animation-delay:0.80s">
+  <text x="640" y="264" class="m" font-size="13">whisper-large-v3-turbo → gpt-4o-mini → gpt-4o-mini-tts</text>
+  <rect x="640" y="274" width="500" height="14" rx="7" fill="#E6DFCC"/>
+  <rect class="bar" x="640" y="274" width="392.4" height="14" rx="7" fill="#6B675E" style="animation-delay:0.80s"/>
+  <text class="val" x="1042.4" y="286" font-size="14" font-weight="700" fill="#26241F" style="animation-delay:1.90s">1703 ms</text>
+</g>
+<g class="row" style="animation-delay:1.05s">
+  <text x="640" y="326" class="m" font-size="13">gpt-4o-mini-transcribe → gpt-4o-mini → gpt-4o-mini-tts</text>
+  <rect x="640" y="336" width="500" height="14" rx="7" fill="#E6DFCC"/>
+  <rect class="bar" x="640" y="336" width="420.0" height="14" rx="7" fill="#6B675E" style="animation-delay:1.05s"/>
+  <text class="val" x="1070.0" y="348" font-size="14" font-weight="700" fill="#26241F" style="animation-delay:2.15s">1823 ms</text>
+</g>
+</svg>

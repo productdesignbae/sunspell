@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="One voice turn on one clock: hear 270 ms, think 167 ms, first audible reply at 1330 ms.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#FBF7EC}
+.seg{transform-box:fill-box;transform-origin:left center;animation:grow 8s cubic-bezier(.3,.7,.2,1) infinite}
+.lab{opacity:0;animation:fade 8s ease infinite}
+.head{animation:sweep 8s linear infinite}
+.done{opacity:0;animation:done 8s ease infinite}
+@keyframes grow{0%,4%{transform:scaleX(0)}18%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes fade{0%,10%{opacity:0}20%,90%{opacity:1}100%{opacity:0}}
+@keyframes sweep{0%{transform:translateX(0)}60%,100%{transform:translateX(922.1px)}}
+@keyframes done{0%,58%{opacity:0}64%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.seg,.lab,.head,.done{animation:none!important;opacity:1;transform:none}}
+</style>
+<rect width="1200" height="300" rx="24" fill="#22211D" stroke="#3A362D"/>
+<text x="80" y="52" font-size="15" font-weight="700" letter-spacing="1.5" style="fill:#B9B2A2">ONE VOICE TURN, ONE CLOCK · whisper-large-v3-turbo → gpt-oss-20b → gpt-4o-mini-tts</text>
+<line x1="80" y1="226" x2="1120" y2="226" stroke="#3A362D" stroke-width="2"/>
+<line x1="80.0" y1="220" x2="80.0" y2="232" stroke="#3A362D" stroke-width="2"/><text x="80.0" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">0 ms</text><line x1="253.3" y1="220" x2="253.3" y2="232" stroke="#3A362D" stroke-width="2"/><text x="253.3" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">250 ms</text><line x1="426.7" y1="220" x2="426.7" y2="232" stroke="#3A362D" stroke-width="2"/><text x="426.7" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">500 ms</text><line x1="600.0" y1="220" x2="600.0" y2="232" stroke="#3A362D" stroke-width="2"/><text x="600.0" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">750 ms</text><line x1="773.3" y1="220" x2="773.3" y2="232" stroke="#3A362D" stroke-width="2"/><text x="773.3" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">1000 ms</text><line x1="946.7" y1="220" x2="946.7" y2="232" stroke="#3A362D" stroke-width="2"/><text x="946.7" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">1250 ms</text><line x1="1120.0" y1="220" x2="1120.0" y2="232" stroke="#3A362D" stroke-width="2"/><text x="1120.0" y="254" font-size="12" text-anchor="middle" style="fill:#B9B2A2">1500 ms</text>
+<g><rect class="seg" x="80.0" y="84" width="187.2" height="30" rx="15" fill="#FFDA6A" style="animation-delay:0.2s"/>
+<text class="lab" x="94.0" y="104" font-size="14" font-weight="700" fill="#26241F" style="fill:#26241F;animation-delay:0.6000000000000001s">Hear · 270 ms</text></g>
+<g><rect class="seg" x="267.2" y="128" width="115.8" height="30" rx="15" fill="#8FC3FF" style="animation-delay:1.2s"/>
+<text class="lab" x="281.2" y="148" font-size="14" font-weight="700" fill="#26241F" style="fill:#26241F;animation-delay:1.6s">Think · 167 ms</text></g>
+<g><rect class="seg" x="383.0" y="172" width="619.1" height="30" rx="15" fill="#FBF7EC" style="animation-delay:2.2s"/>
+<text class="lab" x="397.0" y="192" font-size="14" font-weight="700" fill="#191815" style="fill:#191815;animation-delay:2.6s">Speak · 893 ms</text></g>
+<g class="head"><line x1="80" y1="72" x2="80" y2="232" stroke="#FFDA6A" stroke-width="3"/><circle cx="80" cy="72" r="6" fill="#FFDA6A"/></g>
+<g class="done"><text x="1016.1" y="120" font-size="40" font-weight="800">1330 ms</text>
+<text x="1016.1" y="146" font-size="14" style="fill:#B9B2A2">first audible reply</text></g>
+<text x="80" y="284" font-size="13" style="fill:#B9B2A2">Median of real requests, 13 Dec 2026. Stages overlap in a real turn; the Inspector times the whole wait, not a sum of parts.</text>
+</svg>

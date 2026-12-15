@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Five kinds of test: speech to text, language model, text to speech, response chain, and the full voice turn, each with its metric names.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#26241F} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.pop{opacity:0;animation:pop 8s ease infinite}
+@keyframes pop{0%{opacity:0;transform:translateY(8px)}8%,92%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.pop{animation:none!important;opacity:1;transform:none}}</style>
+<text x="40" y="38" font-size="15" font-weight="700" letter-spacing="1.5" style="fill:#6B675E">FIVE KINDS OF TEST · METRIC NAMES ARE A PUBLIC CONTRACT (docs/METHODOLOGY.md)</text>
+<g class="pop" style="animation-delay:0s"><rect x="40" y="60" width="212" height="160" rx="18" fill="#FFFFFF" stroke="#E6DFCC" stroke-width="2"/>
+<text x="56" y="92" class="m" font-size="13" style="fill:#6B675E">kind: "stt"</text>
+<text x="56" y="120" font-size="18" font-weight="800" style="fill:#26241F">Speech to text</text>
+<text x="56" y="142" font-size="13" style="fill:#6B675E">Hear</text>
+<text x="56" y="170" class="m" font-size="12" style="fill:#26241F">transcript_ms</text><text x="56" y="188" class="m" font-size="12" style="fill:#26241F">rtf</text><text x="56" y="206" class="m" font-size="12" style="fill:#26241F">transcript_words</text></g>
+<g class="pop" style="animation-delay:0.25s"><rect x="267" y="60" width="212" height="160" rx="18" fill="#FFFFFF" stroke="#E6DFCC" stroke-width="2"/>
+<text x="283" y="92" class="m" font-size="13" style="fill:#6B675E">kind: "llm"</text>
+<text x="283" y="120" font-size="18" font-weight="800" style="fill:#26241F">Language model</text>
+<text x="283" y="142" font-size="13" style="fill:#6B675E">Think</text>
+<text x="283" y="170" class="m" font-size="12" style="fill:#26241F">ttft_ms</text><text x="283" y="188" class="m" font-size="12" style="fill:#26241F">first_sentence_ms</text><text x="283" y="206" class="m" font-size="12" style="fill:#26241F">total_ms</text></g>
+<g class="pop" style="animation-delay:0.5s"><rect x="494" y="60" width="212" height="160" rx="18" fill="#FFFFFF" stroke="#E6DFCC" stroke-width="2"/>
+<text x="510" y="92" class="m" font-size="13" style="fill:#6B675E">kind: "tts"</text>
+<text x="510" y="120" font-size="18" font-weight="800" style="fill:#26241F">Text to speech</text>
+<text x="510" y="142" font-size="13" style="fill:#6B675E">Speak</text>
+<text x="510" y="170" class="m" font-size="12" style="fill:#26241F">ttfb_ms</text><text x="510" y="188" class="m" font-size="12" style="fill:#26241F">ttfa_audible_ms</text><text x="510" y="206" class="m" font-size="12" style="fill:#26241F">rtf</text></g>
+<g class="pop" style="animation-delay:0.75s"><rect x="721" y="60" width="212" height="160" rx="18" fill="#FFFFFF" stroke="#E6DFCC" stroke-width="2"/>
+<text x="737" y="92" class="m" font-size="13" style="fill:#6B675E">kind: "chain"</text>
+<text x="737" y="120" font-size="18" font-weight="800" style="fill:#26241F">Response chain</text>
+<text x="737" y="142" font-size="13" style="fill:#6B675E">Think → Speak</text>
+<text x="737" y="170" class="m" font-size="12" style="fill:#26241F">llm_first_sentence_ms</text><text x="737" y="188" class="m" font-size="12" style="fill:#26241F">response_audible_ms</text></g>
+<g class="pop" style="animation-delay:1s"><rect x="948" y="60" width="212" height="160" rx="18" fill="#FFDA6A" stroke="#FFDA6A" stroke-width="2"/>
+<text x="964" y="92" class="m" font-size="13" style="fill:#26241F">kind: "turn"</text>
+<text x="964" y="120" font-size="18" font-weight="800" style="fill:#26241F">Full voice turn</text>
+<text x="964" y="142" font-size="13" style="fill:#26241F">Hear → Think → Speak</text>
+<text x="964" y="170" class="m" font-size="12" style="fill:#26241F">stt_ms</text><text x="964" y="188" class="m" font-size="12" style="fill:#26241F">llm_ttft_ms</text><text x="964" y="206" class="m" font-size="12" style="fill:#26241F">turn_audible_ms</text></g>
+</svg>

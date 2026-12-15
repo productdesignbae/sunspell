@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 44" width="152" height="44" role="img" aria-label="sunspell.co">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif} .tw{transform-box:fill-box;transform-origin:center;animation:tw 3s ease-in-out infinite} .sh{animation:sh 3.5s ease-in-out infinite}
+@keyframes tw{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.25) rotate(12deg)}90%{transform:scale(.95)}}
+@keyframes sh{0%,60%{transform:translateX(-80px)}100%{transform:translateX(232px)}}
+@media (prefers-reduced-motion:reduce){.tw,.sh{animation:none!important}}</style>
+<defs><clipPath id="c"><rect width="152" height="44" rx="22"/></clipPath><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="152" height="44" rx="22" fill="#22211D" stroke="#3A362D" stroke-width="2"/></g>
+<path d="M0 0h1v1H0zM4 0h1v1H4zM8 0h1v1H8zM1 1h1v1H1zM7 1h1v1H7zM3 2h3v1H3zM2 3h1v1H2zM6 3h1v1H6zM0 4h1v1H0zM2 4h1v1H2zM6 4h1v1H6zM8 4h1v1H8zM2 5h1v1H2zM6 5h1v1H6zM3 6h3v1H3zM1 7h1v1H1zM7 7h1v1H7zM0 8h1v1H0zM4 8h1v1H4zM8 8h1v1H8z" fill="#FBF7EC" transform="translate(13,13) scale(2)"/>
+<text x="40" y="28" font-size="16" font-weight="700" fill="#FBF7EC">sunspell.co</text>
+</svg>

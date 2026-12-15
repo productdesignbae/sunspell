@@ -1,10 +1,59 @@
-# sunspell.
+<p align="center">
+  <a href="https://github.com/productdesignbae/sunspell" title="Sunspell Voice Latency Inspector on GitHub">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg"><img src="assets/readme/hero-light.svg" alt="Sunspell Voice Latency Inspector: real full voice turns measured on one clock, from the end of the caller's speech to the first audible reply. Fastest stack 1330 ms." width="100%"/></picture>
+  </a>
+</p>
 
-**Building in the open. Giving back to the builders.**
+<h1 align="center">Measure voice AI latency <em>on one clock.</em></h1>
 
-Sunspell is an independent initiative that makes voice and conversational AI easier to build, understand and evaluate. Created by Shiuli Chakravorty. This repository is Sunspell's open-source tool, the **Voice Latency Inspector**. The website, [sunspell.co](https://sunspell.co), is free to use; its code is not part of this repository.
+<p align="center">
+  <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;<a href="https://github.com/productdesignbae/sunspell/stargazers" title="Star the Sunspell Voice Latency Inspector on GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn-star-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/btn-star-light.svg"><img src="assets/readme/btn-star-light.svg" alt="Star Sunspell on GitHub" height="36" align="absmiddle"/></picture></a> &nbsp;·&nbsp;
+  <a href="https://sunspell.co" title="sunspell.co: tested results, the Inspector and games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/btn-site-light.svg"><img src="assets/readme/btn-site-light.svg" alt="sunspell.co" height="36" align="absmiddle"/></picture></a> &nbsp;·&nbsp;
+  <a href="docs/guide/quick-start.md" title="Quick start and guides"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn-docs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/btn-docs-light.svg"><img src="assets/readme/btn-docs-light.svg" alt="Docs" height="36" align="absmiddle"/></picture></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/spaces/askshiuli/sunspell" title="Sunspell on Hugging Face"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn-hf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/btn-hf-light.svg"><img src="assets/readme/btn-hf-light.svg" alt="Hugging Face" height="36" align="absmiddle"/></picture></a>
+</p>
 
-> Status: first release, December 2026.
+<p align="center">The open-source <b>Voice Latency Inspector</b> times speech to text, the language model, text to speech and the full voice turn <b>on one clock</b>, with your own keys, from your own region. Every number comes with the run file that produced it.</p>
+
+<p align="center">
+  <b>One clock</b> · every stage, overlaps included &nbsp;·&nbsp; <b>Your keys</b> · your region, your network &nbsp;·&nbsp; <b>Real runs</b> · never made up
+</p>
+
+<div align="center">
+
+[![stars](https://img.shields.io/github/stars/productdesignbae/sunspell?style=flat-square&label=stars&color=FFDA6A)](https://github.com/productdesignbae/sunspell/stargazers)
+[![license](https://img.shields.io/badge/license-Apache--2.0-26241F?style=flat-square)](LICENSE)
+[![node](https://img.shields.io/badge/node-22.18%2B-26241F?style=flat-square)](https://nodejs.org/)
+[![dependencies](https://img.shields.io/badge/runtime%20dependencies-0-9FCBFF?style=flat-square)](packages/inspector/package.json)
+[![ci](https://img.shields.io/github/actions/workflow/status/productdesignbae/sunspell/ci.yml?branch=main&style=flat-square&label=tests)](https://github.com/productdesignbae/sunspell/actions)
+
+</div>
+
+<br/>
+
+<h2 align="center">One voice turn, <em>one clock</em></h2>
+
+<p align="center">Stages overlap in a real conversation, and audio often starts with silence.<br/>The Inspector times the whole wait the caller hears, not a sum of parts.</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/turn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/turn-light.svg"><img src="assets/readme/turn-light.svg" alt="One real voice turn: hear 270 ms, think 167 ms, first audible reply at 1330 ms." width="100%"/></picture>
+</p>
+
+<br/>
+
+<h2 align="center">How it <em>works</em></h2>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/framework-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/framework-light.svg"><img src="assets/readme/framework-light.svg" alt="How the Voice Latency Inspector works: you bring your keys, a config, audio or text and your region; the engine times hear, think and speak on one clock; you get a run file, an HTML report, a CSV and the Inspector view." width="100%"/></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/kinds-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/kinds-light.svg"><img src="assets/readme/kinds-light.svg" alt="Five kinds of test with their metric names." width="100%"/></picture>
+</p>
+
+<br/>
+
+<sub>Sunspell is an independent initiative by Shiuli Chakravorty that makes voice and conversational AI easier to build, understand and evaluate. This repository is its open-source tool. The website, [sunspell.co](https://sunspell.co), is free to use with sign-in; its code is not part of this repository.</sub>
 
 ## Voice Latency Inspector
 
@@ -108,3 +157,17 @@ When you publish numbers measured with Sunspell, link to the run file and add th
 The badge is a static image. Sunspell adds no tracking or telemetry to the tool or the badge. 
 
 Sunspell is independent of any provider it measures and of any company its founder works with.
+
+<br/>
+
+<h2 align="center">If Sunspell helps you, <em>star it</em> ⭐</h2>
+
+<p align="center">Stars help other voice AI builders find honest numbers. Issues, provider adapters and results from your region are just as welcome: see <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+
+<p align="center">
+  <a href="https://github.com/productdesignbae/sunspell/stargazers" title="Star Sunspell on GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn-star-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/btn-star-light.svg"><img src="assets/readme/btn-star-light.svg" alt="Star Sunspell on GitHub" height="44"/></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://star-history.com/#productdesignbae/sunspell&Date"><img src="https://api.star-history.com/svg?repos=productdesignbae/sunspell&type=Date" alt="Star history of the Sunspell Voice Latency Inspector" width="70%"/></a>
+</p>

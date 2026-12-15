@@ -5,7 +5,7 @@ The Sunspell Voice Latency Inspector is open source: the **code in this reposito
 ## What is reserved (all rights reserved)
 - The name **Sunspell** and the wordmark **sunspell.** (lowercase, with the full stop).
 - The **pixel sun mark** in every colour, wherever it appears, including inside reports the Inspector generates.
-- **Sunspell's brand images and visuals**, and the **sunspell.co website**, its design and its games (not open source).
+- **Sunspell's brand images and visuals**, including the README pictures in `assets/readme/`, and the **sunspell.co website**, its design and its games (not open source).
 - The **look of the Sunspell website and posts** taken as a whole: the combination of the name, sun mark, colours and imagery that makes something look like Sunspell.
 
 The Apache-2.0 licence does not cover any of these (Apache-2.0, section 6: no trademark rights). The CC BY 4.0 licence does not cover them either.
